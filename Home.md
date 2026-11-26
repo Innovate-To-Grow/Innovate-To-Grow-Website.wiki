@@ -1,32 +1,83 @@
-The Innovate To Grow website supports UC Merced’s School of Engineering. Its Django REST Framework backend and React/TypeScript frontend power the public website, project catalog, events, CMS, and admin console.
+<!-- Managed by the docs-to-wiki workflow. -->
+Documentation for the Innovate To Grow website at the UC Merced School of Engineering.
+
+These pages are published from [the repository documentation](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/tree/main/docs).
+To update a page, edit its source Markdown file in the repository.
 
 ## Architecture
 
-- [System overview](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/architecture/system-overview.md) explains the platform and how its components fit together.
-- [Architecture index](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/architecture/index.md) lists the technical guides.
-- [Backend architecture](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/architecture/backend.md) and [frontend architecture](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/architecture/frontend.md) cover how the codebase is organized.
-- [Request flow](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/architecture/request-flow.md) follows requests from the browser to Django. [Integrations](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/architecture/integrations.md) covers the external services the platform uses.
-- [Member import review](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/architecture/member-import-review.md) explains how imports are staged, reviewed, and applied.
+- [Architecture](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--index)
+- [Backend Architecture](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--backend)
+- [Frontend Architecture](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--frontend)
+- [Integration Points](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--integrations)
+- [Member import review](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--member-import-review)
+- [Request Flow](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--request-flow)
+- [System overview](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--system-overview)
 
 ## Deployment
 
-- [Deployment guide](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/deployment/index.md) links to setup and release procedures.
-- [Local development](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/deployment/local-development.md) explains how to run the project. [Environments](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/deployment/environments.md) describes local, CI, and production configuration.
-- [Backend deployment](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/deployment/backend.md) covers Docker and Amazon ECS. [Frontend deployment](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/deployment/frontend.md) covers the Vite build and AWS Amplify.
-- [CI/CD](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/deployment/ci-cd.md) describes the GitHub Actions workflows. [Production deployment approval](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/deployment/production.md) explains the release approval process.
+- [Deployment Guide](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--deployment--index)
+- [Backend Deployment](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--deployment--backend)
+- [CI/CD](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--deployment--ci-cd)
+- [Environments](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--deployment--environments)
+- [Frontend Deployment](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--deployment--frontend)
+- [Local Development](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--deployment--local-development)
+- [Production Deployment Approval](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--deployment--production)
 
 ## Operations
 
-- [Operations runbook outline](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/operations/ops-runbook.md) covers responsibilities, renewals, rollback, and incident response.
-- [Admin CLI](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/operations/cli-admin.md) documents how to use `i2g-admin`.
-- [Code scanning](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/operations/code-scanning.md) describes alert triage and remediation.
-- [Send verification](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/operations/send-verification.md) covers email and SMS verification controls. [WAF rate limits](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/operations/waf-rate-limits.md) documents traffic limits for authentication endpoints.
-- [Legacy read-only viewer](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/operations/legacy-view.md) explains how operators access the retired site.
+- [i2g-admin CLI](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--cli-admin)
+- [Code scanning](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--code-scanning)
+- [Legacy read-only viewer rollout and recovery](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--legacy-view)
+- [Operations runbook (skeleton)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--ops-runbook)
+- [Self-hosted email and SMS send verification](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--send-verification)
+- [WAF rate limits (campus-aware)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--waf-rate-limits)
 
 ## Staff Handbook
 
-- [Staff handbook](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/staff/README.md) lists published and planned guides for staff and student assistants who use the admin console.
-- [Members and import](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/staff/02-members-and-import.md) covers managing members and reviewing spreadsheet imports.
-- [Blasts and email monitoring](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/docs/staff/03-blasts-and-email-monitoring.md) covers sending email blasts and checking delivery status.
+- [Staff handbook](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--readme)
+- [Chapter 2: Members & import](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--02-members-and-import)
+- [Chapter 3: Blasts & email monitoring](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--03-blasts-and-email-monitoring)
 
-For other topics, see the [README documentation index](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/README.md#documentation).
+## API
+
+- [API Reference](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--index)
+- [Auth & Mail API](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--auth-and-mail)
+- [CMS & News API](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--cms-and-news)
+- [Events API](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--events)
+- [Projects API](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--projects)
+- [Routing Overview](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--routing-overview)
+
+## CMS & Admin
+
+- [CMS & Admin Guide](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--index)
+- [Content Management](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--content-management)
+- [CSS contract for CMS content](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--css-contract)
+- [Django Admin](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--django-admin)
+- [Legacy Event Pages CMS HTML](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--legacy-event-pages-cms-html)
+- [Member & Mail Tools](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--member-and-mail-tools)
+- [Operations](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--operations)
+- [Theme: design tokens and custom CSS](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--theme-and-custom-css)
+
+## Integrations
+
+- [Google Sheets Data Flow](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--google-sheets--data-flow)
+- [Google Sheets Integration](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--google-sheets--index)
+- [Google Sheets Operations](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--google-sheets--operations)
+- [Assistant and AI search limits](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--limits--assistant-limits)
+- [Delivery rates (Smart rate and manual rate)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--limits--delivery-rates)
+- [Request limits (Smart limit and manual limit)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--limits--request-limits)
+- [Assistant Usage Dashboard](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--limits--system-intelligence-usage)
+- [AWS SMS: opt-outs, quiet hours, links and ticket texts](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--messaging--aws-sms)
+- [Email Monitoring (telemetry and bounce processing)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--messaging--email-monitoring)
+- [Gmail API email](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--messaging--gmail-api-email)
+- [Helpdesk (tickets from the i2g@ mailbox), a ServiceNow-style service desk](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--messaging--helpdesk)
+- [Microsoft Graph Email (Outlook / Exchange Online)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--messaging--microsoft-graph-email)
+- [AWS SES Event Tracking (Bounces, Complaints, Deliveries)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--messaging--ses-event-tracking)
+
+## Standards
+
+- [Code Quality Rules](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--standards--code-quality)
+- [Repository Structure](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--standards--repository-structure)
+
+[Project README](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/README.md)
