@@ -13,7 +13,7 @@ Technical architecture of the Innovate To Grow platform — a Django REST Framew
 - [Request limits](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--limits--request-limits) — Inbound limits by scope and priority tier, Smart limit, counters and the operator runbook
 - [Email monitoring](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--messaging--email-monitoring) — Telemetry of every outgoing email and attempt, Microsoft Graph bounce processing, and the dashboard
 - [Member import review](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--member-import-review) — Members → Import: staged batches, the analysis (conflicts C1–C9, risky ticks R1–R9), fingerprints and the all-or-nothing apply
-- [Helpdesk](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--messaging--helpdesk) — Every message to the i2g@ mailbox becomes a ticket, worked ServiceNow style (impact × urgency priority, assignment groups, SLA, resolution codes); replies, acknowledgements and notifications only once shadow mode is switched off
+- [Helpdesk](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--messaging--helpdesk) — Every message to the i2g@ mailbox becomes a ticket, worked ServiceNow style (impact × urgency priority, SLA, resolution codes) as shared tickets with no owner; replies and acknowledgements only once shadow mode is switched off
 
 ## Standards ([`docs/standards/`](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/tree/main/docs/standards))
 
