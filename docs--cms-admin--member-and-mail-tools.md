@@ -367,7 +367,7 @@ replacement, `{{name}}` or `{{ name }}`):
 
 | Variable | Replaced with |
 |----------|--------------|
-| `{{ first_name }}`, `{{ last_name }}`, `{{ full_name }}` | Recipient's name (for event-based audiences, the registration's attendee name when set) |
+| `{{ first_name }}`, `{{ last_name }}`, `{{ full_name }}` | Recipient's name (for event-based audiences, the registration's attendee name when set). Each recipient log stores the names when the campaign is sent or queued, so the background worker and a resumed send use the same names; a log from before this was stored uses the member's account name |
 | `{{ login_link }}` | The recipient's login link (see [Login link tokens](#login-link-tokens)); for a manual address that belongs to no active member, a link to the site's sign-in page (`FRONTEND_URL/login`) |
 
 There is no unsubscribe placeholder. With **Include one-click unsubscribe** on, every email to a member (any
@@ -548,7 +548,7 @@ starts with the address the message was received at when it is one of them:
 | From choice | When it is offered | Sent through |
 |---|---|---|
 | Notification Delivery's From address | email delivery is active and configured | the active provider, as before |
-| A Graph mailbox | in the scope with send permission, and the Graph configuration passed what switching email to Graph requires | Microsoft Graph |
+| A Graph mailbox | in the scope with send permission, and the Graph configuration passed what switching email to Graph requires | Microsoft Graph, posted through the Sender Mailbox: a mailbox other than the Sender Mailbox needs an Exchange **Send As** grant for it, or that reply fails with `ErrorSendAsDenied` (other Graph mail keeps going out) |
 | A Gmail API account | on the allow-list and verified by the access check for the installed key | Gmail API |
 | A Gmail Access Account | **Allow Replies From This Account** on, with its SMTP host/port (default `smtp.gmail.com:587`, STARTTLS) | SMTP with the account's own login (app password) |
 
