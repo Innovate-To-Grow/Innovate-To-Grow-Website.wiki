@@ -27,7 +27,7 @@ The admin sidebar is organized into five sections:
 | Section | Models |
 |---------|--------|
 | Site Settings | SiteSettings, SiteMaintenanceControl, GoogleCredentialConfig, AWSCredentialConfig; the Request Limits page ([Request limits](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--limits--request-limits)) |
-| CMS | CMSPage, CMSBlock, CMSAsset, NewsArticle, NewsFeedSource, Menu, FooterContent |
+| CMS | CMSPage, CMSBlock, CMSAsset, NewsArticle, NewsFeedSource, Menu, HeaderLink, FooterContent |
 | Events | Event, EventRegistration, Ticket, Question, CheckIn, CurrentProjectSchedule |
 | Projects | Semester, Project |
 | Members & Auth | Member, ContactEmail, ContactPhone, AdminInvitation, EmailAuthChallenge |
