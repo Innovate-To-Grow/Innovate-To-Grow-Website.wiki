@@ -38,6 +38,7 @@ To update a page, edit its source Markdown file in the repository.
 - [Staff handbook](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--readme)
 - [Chapter 2: Members & import](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--02-members-and-import)
 - [Chapter 3: Blasts & email monitoring](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--03-blasts-and-email-monitoring)
+- [Chapter 7: Website content](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--07-website-content)
 
 ## API
 
