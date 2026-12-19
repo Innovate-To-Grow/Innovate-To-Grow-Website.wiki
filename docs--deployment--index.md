@@ -21,7 +21,6 @@ Runbooks, security controls and operator tools:
 - [Legacy read-only viewer](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--legacy-view) — Private CloudFront gateway to the retired Flask site, launched from Admin
 - [WAF rate limits](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--waf-rate-limits) — Campus-aware AWS WAF rules for the unauthenticated auth endpoints
 - [Operations runbook (skeleton)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--ops-runbook) — Owners, expiry calendar, deploy and rollback, incident playbooks; values live in the private ops doc
-- [i2g-admin CLI](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--cli-admin) — Terminal CRUD over `/admin-api/` via OAuth2 + PKCE, riding the admin login
 
 ## Related integrations
 

@@ -11,7 +11,6 @@ Content management, Django admin operations, and member/mail tooling for the Inn
 - [Operations](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--operations) — Maintenance mode, data management, and operational tasks
 - [CSS contract](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--css-contract) — Classes CMS content may use, and how to change them
 - [Theme: design tokens and custom CSS](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--theme-and-custom-css) — Site-wide CSS changes without a deploy
-- [i2g-admin CLI](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--cli-admin) — Terminal CRUD over `/admin-api/` via OAuth2 + PKCE, riding the admin login
 - [Legacy event pages](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--legacy-event-pages-cms-html) — Copy-paste CMS HTML for the legacy event pages
 - [Staff handbook](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--readme) — Step-by-step admin tasks for non-developer staff
 

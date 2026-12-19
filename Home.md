@@ -26,7 +26,6 @@ To update a page, edit its source Markdown file in the repository.
 
 ## Operations
 
-- [i2g-admin CLI](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--cli-admin)
 - [Code scanning](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--code-scanning)
 - [Legacy read-only viewer rollout and recovery](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--legacy-view)
 - [Operations runbook (skeleton)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--ops-runbook)
