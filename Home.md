@@ -8,6 +8,7 @@ To update a page, edit its source Markdown file in the repository.
 
 - [Architecture](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--index)
 - [Backend Architecture](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--backend)
+- [Dynamic Forms architecture](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--dynamic-forms)
 - [Frontend Architecture](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--frontend)
 - [Integration Points](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--integrations)
 - [Member import review](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--member-import-review)
@@ -38,12 +39,14 @@ To update a page, edit its source Markdown file in the repository.
 - [Chapter 2: Members & import](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--02-members-and-import)
 - [Chapter 3: Blasts & email monitoring](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--03-blasts-and-email-monitoring)
 - [Chapter 7: Website content](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--07-website-content)
+- [Chapter 9: Dynamic forms](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--09-dynamic-forms)
 
 ## API
 
 - [API Reference](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--index)
 - [Auth & Mail API](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--auth-and-mail)
 - [CMS & News API](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--cms-and-news)
+- [Dynamic Forms API](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--dynamic-forms)
 - [Events API](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--events)
 - [Projects API](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--projects)
 - [Routing Overview](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--routing-overview)

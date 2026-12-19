@@ -13,6 +13,7 @@ Content management, Django admin operations, and member/mail tooling for the Inn
 - [Theme: design tokens and custom CSS](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--theme-and-custom-css) — Site-wide CSS changes without a deploy
 - [Legacy event pages](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--cms-admin--legacy-event-pages-cms-html) — Copy-paste CMS HTML for the legacy event pages
 - [Staff handbook](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--readme) — Step-by-step admin tasks for non-developer staff
+- [Dynamic forms (staff guide)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--09-dynamic-forms) — Building forms, placing them on pages, responses, exports and per-form rights; design notes in [Dynamic Forms architecture](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--architecture--dynamic-forms)
 
 ## Who this is for
 

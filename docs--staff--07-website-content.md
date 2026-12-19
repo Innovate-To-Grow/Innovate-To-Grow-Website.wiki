@@ -4,7 +4,8 @@
 How images, sponsor logos and short links (redirects) work on the public website. Pages, menus, footer and the
 home page will be added to this chapter later. [Back to the handbook](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--readme).
 
-Every task in this chapter is open to every Admin.
+Every task in this chapter is open to every Admin. Forms on pages (the **Dynamic Form** block) have their own
+chapter: [Dynamic forms](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--staff--09-dynamic-forms).
 
 ## 7.1 Images and files
 

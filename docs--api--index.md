@@ -10,6 +10,7 @@ REST API documentation for the Innovate To Grow platform. The API is built with 
 - [Events](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--events) — Event registration, ticketing, schedule, and check-in
 - [Projects](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--projects) — Past project archives and sharing
 - [CMS & News](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--cms-and-news) — CMS pages, news articles, analytics, and layout
+- [Dynamic Forms](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--api--dynamic-forms) — Form definitions, submissions, own responses and drafts, private uploads, and form-scoped verification codes
 
 ## Who this is for
 
