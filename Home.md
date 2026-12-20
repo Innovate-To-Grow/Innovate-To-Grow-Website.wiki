@@ -71,7 +71,7 @@ To update a page, edit its source Markdown file in the repository.
 - [Assistant and AI search limits](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--limits--assistant-limits)
 - [Delivery rates (Smart rate and manual rate)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--limits--delivery-rates)
 - [Request limits (Smart limit and manual limit)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--limits--request-limits)
-- [Assistant Usage Dashboard](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--limits--system-intelligence-usage)
+- [Site AI Usage Dashboard](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--limits--system-intelligence-usage)
 - [AWS SMS: opt-outs, quiet hours, links and ticket texts](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--messaging--aws-sms)
 - [Email Monitoring (telemetry and bounce processing)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--messaging--email-monitoring)
 - [Gmail API email](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--integrations--messaging--gmail-api-email)
