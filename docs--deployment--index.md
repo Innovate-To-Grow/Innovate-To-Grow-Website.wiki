@@ -21,6 +21,7 @@ Runbooks, security controls and operator tools:
 - [Legacy read-only viewer](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--legacy-view) — Private CloudFront gateway to the retired Flask site, launched from Admin
 - [WAF rate limits](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--waf-rate-limits) — Campus-aware AWS WAF rules for the unauthenticated auth endpoints
 - [Operations runbook (skeleton)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--ops-runbook) — Owners, expiry calendar, deploy and rollback, incident playbooks; values live in the private ops doc
+- [MCP server](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--mcp-server) — Claude, ChatGPT and Codex operate I2G Admin at `/mcp` as the approving Admin (OAuth 2.1, audited, rollback)
 
 ## Related integrations
 
