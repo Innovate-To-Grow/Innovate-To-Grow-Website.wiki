@@ -28,6 +28,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Review a member import before it is applied](Admin-Tutorial--review-a-member-import) – Read the review page of an import, decide the rows that need a decision, confirm, and find the import again in the history. (2:54)
 - [Switch a member's primary email](Admin-Tutorial--switch-primary-email) – Make another verified address the member's primary email, read what the switch changes and what it does not, and check the History entry. (1:38)
 - [Find emails and phone numbers in Emails & Phones](Admin-Tutorial--emails-and-phones) – Search every address and phone number without opening a member, find the ones that belong to nobody, and read the phone sign-in status. (1:41)
+- [Invite a new Admin](Admin-Tutorial--invite-an-admin) – Send an Admin invitation by email, see the message the person receives and the page where they create their account, and check the result in the admin. (1:46)
 
 ## Campaigns & Email
 
@@ -39,6 +40,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:35)
 - [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, read why a method is not ready, send a test through it, and learn what Use for email and Configure do. (2:08)
 - [Send a campaign again: duplicate and resume](Admin-Tutorial--duplicate-and-retry-a-campaign) – A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back. (2:24)
+- [Inbox: read the replies to your campaigns](Admin-Tutorial--inbox) – See where replies to campaigns arrive, what the Inbox page shows, and what it needs before it can show any mail. (1:36)
 - [Notification Delivery and Delivery Rates: how email and texts are sent](Admin-Tutorial--delivery-rates-and-notification-delivery) – See how email and text-message delivery is set up on Notification Delivery, and control how fast the site sends and reads on Delivery Rates. (2:17)
 
 ## Email Monitoring
@@ -67,6 +69,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Create an event](Admin-Tutorial--create-an-event) – Create a new event with its dates, place, registration switches and ticket types, so people can register on the website. (2:42)
 - [Current projects and schedule](Admin-Tutorial--current-projects-and-schedule) – See where the event-day schedule comes from: the teams, the tracks, the agenda and the Google Sheet behind them. (2:22)
 - [Registrations and tickets](Admin-Tutorial--event-registrations) – Find the people who registered for an event, email them their tickets, and export the list. (2:24)
+- [Show and hide the winners](Admin-Tutorial--winners) – Choose how the winners look on the event page, then reveal them to visitors, and hide them again. (2:03)
 
 ## Dynamic Forms
 
@@ -75,6 +78,10 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Put a form on a page](Admin-Tutorial--put-a-form-on-a-page) – Add a Dynamic Form block to a website page, pick the form, set how it looks, save, and check where the form is used. (2:00)
 - [Read form responses and export them](Admin-Tutorial--form-responses-and-exports) – Open the responses to a form, search them, read one in full, mark it reviewed, quarantine a file, then export all responses to a file. (2:07)
 - [Choose who sees a form's responses, and read the Audit Log](Admin-Tutorial--form-access-and-audit-log) – Give Admins rights on one form on its Access page, see the safeguard that keeps one manager, then read the form's history in the Audit Log. (2:03)
+
+## Site Settings & System Intelligence
+
+- [Read the Admin Log](Admin-Tutorial--admin-log) – See who changed what in the admin, and when, and narrow the list with Filters. (1:52)
 
 ---
 How these videos are made: a scripted browser records a local demo site, a synthetic voice reads the narration, and the captions come from the same text. If the admin changes, a video can be re-recorded from its script.
