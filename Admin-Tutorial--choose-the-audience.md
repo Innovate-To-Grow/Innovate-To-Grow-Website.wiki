@@ -2,33 +2,31 @@
 
 > Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → + (Add) → Audience · **Length:** 2:53
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → + (Add) → Audience · **Length:** 2:46
 
 ## Watch
 
 [![Choose who receives an email – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-the-audience-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-the-audience.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-the-audience.mp4)** (MP4, 5.83 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-the-audience.mp4)** (MP4, 5.98 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
 ## Steps
 
-1. Welcome. In this tutorial you will learn how to choose who receives a broadcast email.
-2. In the menu on the left, click Broadcast Campaigns.
-3. This is the list of campaigns. The Audience column shows who each one goes to. To add one, click the plus button.
-4. The form starts with the audience. For a newsletter, keep All subscribers. It is the only choice that respects unsubscribes.
-5. Send to picks the addresses that are used: the primary email only, or every email address a member has saved.
-6. Some choices reveal more fields. Event Registrants asks for an event. Selected Members lets you pick people. Manual Emails lets you type addresses.
-7. Exclude audience removes a second group. For example: all subscribers, except people who already registered for an event.
-8. Nothing is saved until you click Save. These drafts are saved already. Open the first one, and click Preview Recipients.
-9. Eleven people get this one. Devon Whitfield is included, even though his address is not verified. Noah Lindqvist is missing because he unsubscribed, and Chloe Marchetti because her account is deactivated.
-10. Now compare. This draft goes to All active members. Open it, and click Preview Recipients.
-11. Thirteen addresses. Noah is on the list, even though he unsubscribed. Leah appears twice, because Send to is all emails. Use this audience only for messages everyone must get.
-12. Event audiences work the same way. Open the draft for the Spring Showcase registrants, and click Preview Recipients.
-13. All nine registered people get it, including Noah, who unsubscribed, and Chloe, whose account is deactivated. Only All subscribers checks unsubscribes.
-14. One more draft: all subscribers, except the registrants. Let us preview it. Four people remain: subscribers who have not registered yet. That is what Exclude audience does.
-15. To sum up: pick the audience, then always check Preview Recipients before you send. The list is fixed when sending starts.
+1. In the left menu, click **Broadcast Campaigns**.
+2. The **Audience** column of the list shows who each campaign goes to. To add a campaign, click the **plus** button.
+3. At the top of the form, **Audience type** says who gets the email. For a newsletter, keep **All subscribers**: it is the only choice that respects unsubscribes.
+4. **Send to** chooses which addresses are used: the primary email only, or every email address a member has saved.
+5. Some audience types reveal more fields: **Event Registrants** asks for an event, **Selected Members** lets you pick people, and **Manual Emails** lets you type addresses.
+6. **Exclude audience** removes a second group, for example all subscribers except the people who already registered for an event.
+7. Nothing is saved until you click **Save**. Open a saved draft, for example **Spring newsletter: what is new**, and click **Preview Recipients**.
+8. Read **Total recipients** and the list. A member whose address is not verified is still included. A member who unsubscribed, or whose account is deactivated, is left out of **All subscribers**.
+9. To compare, open a draft that goes to **All active members**, for example **A note for all members**, and click **Preview Recipients**.
+10. This audience also reaches members who unsubscribed, and a member with several addresses appears once for each address when **Send to** is all emails. Use it only for messages everyone must get.
+11. Event audiences work the same way: open **Spring Showcase: what to bring** and click **Preview Recipients**.
+12. Everyone who registered gets the email, including people who unsubscribed or whose account is deactivated. Only **All subscribers** checks unsubscribes.
+13. To leave a group out, preview **Spring Showcase: you are invited**: all subscribers except the registrants. Only the subscribers who have not registered yet remain.
 
 ## Tips
 

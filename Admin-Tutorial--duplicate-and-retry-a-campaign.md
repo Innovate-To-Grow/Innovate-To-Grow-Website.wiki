@@ -2,33 +2,31 @@
 
 > A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → a sent campaign → Duplicate campaign · **Length:** 2:24
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → a sent campaign → Duplicate campaign · **Length:** 2:28
 
 ## Watch
 
 [![Send a campaign again: duplicate and resume – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/duplicate-and-retry-a-campaign-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/duplicate-and-retry-a-campaign.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/duplicate-and-retry-a-campaign.mp4)** (MP4, 4.54 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/duplicate-and-retry-a-campaign.mp4)** (MP4, 5.01 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
 ## Steps
 
-1. Welcome. In this tutorial you will learn what to do after a campaign has gone out: send it again, and finish a campaign that is only partly sent.
-2. Open Broadcast Campaigns. The Status column shows which campaigns are Sent, and which are only Partially sent.
-3. The December newsletter did not reach everyone: one person is missing. Open it.
-4. A sent campaign is locked. Its subject, content and audience are the record of what went out, so you cannot edit them. To send it again, you duplicate it.
-5. Click Duplicate campaign.
-6. Give the new draft a name. Then choose its audience.
-7. Same audience sends to everyone again. A new, empty Manual Emails list is for a few people. Choose that one, and click Create draft copy.
-8. The copy is a draft, so nothing is sent yet. Its subject and content are the same. In Manual Emails, type the address of the person who missed it.
-9. Click Save and continue editing. Saving asks you to confirm: type the word shown on the page, and click Confirm.
-10. Now click Preview Recipients. One person will get it. When you are ready, click Send Campaign, as in the tutorial about sending a broadcast.
-11. The second kind of partly sent campaign has recipients that the delivery limits held back. Volunteer day reminder is one.
-12. Tick its box, choose Resume paused recipients in the action menu, and click Run.
-13. Confirm with the word shown on the page.
-14. A green message says the two paused recipients are being sent. Click Broadcast Campaigns again to reload the list: the campaign is now Sent.
-15. That is how you send a campaign again. Resume paused recipients only sends the held-back ones. A failed recipient needs a new draft, as you just saw.
+1. Open **Broadcast Campaigns**. The **Status** column shows which campaigns are **Sent** and which are only **Partially sent**.
+2. Open a partially sent campaign, for example **December newsletter**, where one person did not receive the email.
+3. A sent campaign is locked: its subject, content and audience are the record of what went out. To send it again, you duplicate it.
+4. Click **Duplicate campaign**.
+5. Give the new draft a name, for example **December newsletter, second try**.
+6. Choose the new, empty **Manual Emails** list to send to just a few people (**Same audience** sends to everyone again), and click **Create draft copy**.
+7. The copy is a draft, so nothing is sent yet. In **Manual Emails**, type the address of the person who missed the email.
+8. Click **Save and continue editing**, type the word shown on the page, and click **Confirm**.
+9. Click **Preview Recipients** to check who will get it. When you are ready, click **Send Campaign**.
+10. The second kind of partly sent campaign has recipients that the delivery limits held back, for example **Volunteer day reminder**.
+11. Tick the campaign's box, choose **Resume paused recipients** in the action menu, and click **Run**.
+12. Confirm with the word shown on the page, and click **Confirm Action**.
+13. A green message says the paused recipients are queued for the background worker. After a few seconds, reload **Broadcast Campaigns**: the campaign is now **Sent**.
 
 ## Tips
 
@@ -36,6 +34,7 @@ _The videos use a demo copy of the site with made-up people and example.com addr
 - Duplicate campaign keeps the subject, the content and the settings. The recipient list and the sign-in links of the original are never copied.
 - Choose Same audience to send the whole campaign again, for example after you corrected the text. Choose New, empty Manual Emails list to send to just a few people.
 - Duplicate as new draft in the list's action menu makes a copy with the same audience in one step.
+- Resume paused recipients queues the held-back recipients for the background worker, which sends them within seconds. Reload the list to see the campaign turn Sent.
 
 ## Warnings
 

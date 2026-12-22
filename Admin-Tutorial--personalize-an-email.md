@@ -2,13 +2,13 @@
 
 > Greet each reader by name and give each one a personal sign-in link, using the tags first name, last name, full name and login link.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → + → Subject and Email Content · **Length:** 2:22
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → + → Subject and Email Content · **Length:** 2:23
 
 ## Watch
 
 [![Personalize an email – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/personalize-an-email-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/personalize-an-email.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/personalize-an-email.mp4)** (MP4, 4.22 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/personalize-an-email.mp4)** (MP4, 4.16 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
@@ -22,10 +22,9 @@ _The videos use a demo copy of the site with made-up people and example.com addr
 6. Click Preview Email. Every tag shows an example name, and the sign-in link is only a placeholder.
 7. Click Proceed to Send. A notice tells you how many recipients have no member account.
 8. Type the campaign name and click Confirm & Send.
-9. The status page counts the three emails. Wait until it says Campaign Sent.
+9. Wait on the status page until it says Campaign Sent.
 10. Each member receives the message with their own name and their own sign-in link.
 11. An address without a member account gets empty name tags and a link to the sign-in page.
-12. That is all. Type each tag exactly as listed, because a tag with a mistake is sent as typed. And never forward an email with a personal link.
 
 ## Tips
 

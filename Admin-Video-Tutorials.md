@@ -37,12 +37,12 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Add a link in an email](Admin-Tutorial--add-a-link-in-an-email) – Put links in an email: a plain web address, a link on words, a personal sign-in link, and the unsubscribe link. (2:51)
 - [Add an image or attachment to an email](Admin-Tutorial--add-an-image-or-attachment-to-an-email) – Show a picture in an email by uploading it under Assets and using its Public URL, and share a file such as a PDF as a link, because emails cannot carry attachments. (2:13)
 - [Send a broadcast email](Admin-Tutorial--send-a-broadcast-email) – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
-- [Personalize an email](Admin-Tutorial--personalize-an-email) – Greet each reader by name and give each one a personal sign-in link, using the tags first name, last name, full name and login link. (2:22)
+- [Choose who receives an email](Admin-Tutorial--choose-the-audience) – Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients. (2:46)
+- [Personalize an email](Admin-Tutorial--personalize-an-email) – Greet each reader by name and give each one a personal sign-in link, using the tags first name, last name, full name and login link. (2:23)
 - [Send a test email](Admin-Tutorial--send-a-test-email) – Check an email on yourself before it goes to everyone: preview it, then send a copy of the campaign that goes only to your own address. (2:27)
 - [Broadcast SMS: write a text-message campaign and check who gets it](Admin-Tutorial--broadcast-sms) – Write a text-message campaign, see the length and cost estimate, preview the recipients, find the confirmation page, and read the SMS Log. (2:25)
 - [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:35)
-- [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, read why a method is not ready, send a test through it, and learn what Use for email and Configure do. (2:08)
-- [Send a campaign again: duplicate and resume](Admin-Tutorial--duplicate-and-retry-a-campaign) – A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back. (2:24)
+- [Send a campaign again: duplicate and resume](Admin-Tutorial--duplicate-and-retry-a-campaign) – A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back. (2:28)
 - [Inbox: read the replies to your campaigns](Admin-Tutorial--inbox) – See where replies to campaigns arrive, what the Inbox page shows, and what it needs before it can show any mail. (1:36)
 - [Notification Delivery and Delivery Rates: how email and texts are sent](Admin-Tutorial--delivery-rates-and-notification-delivery) – See how email and text-message delivery is set up on Notification Delivery, and control how fast the site sends and reads on Delivery Rates. (2:17)
 - [SMS Opt-outs and SMS Settings: keep text messages safe](Admin-Tutorial--sms-settings-and-opt-outs) – Read the SMS Opt-outs list, add and lift a staff opt-out, and tour SMS Settings: opt-out footer, quiet hours, cost estimate, links and ticket texts. (2:27)
@@ -76,7 +76,8 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Current projects and schedule](Admin-Tutorial--current-projects-and-schedule) – See where the event-day schedule comes from: the teams, the tracks, the agenda and the Google Sheet behind them. (2:22)
 - [Projects and semesters](Admin-Tutorial--projects-and-semesters) – Add a project, import many projects from a CSV file, and publish semesters so visitors can see them. (2:50)
 - [Registrations and tickets](Admin-Tutorial--event-registrations) – Find the people who registered for an event, email them their tickets, and export the list. (2:24)
-- [Show and hide the winners](Admin-Tutorial--winners) – Choose how the winners look on the event page, then reveal them to visitors, and hide them again. (2:03)
+- [Project Resources](Admin-Tutorial--project-resources) – Tour the page that pulls past projects from a Google Sheet: the connection card, auto sync, shared links and the sync logs. (2:11)
+- [Registration sheet sync](Admin-Tutorial--registration-sheet-sync) – Tour the page that copies an event's registrations into a Google Sheet: connection, timing, columns and history. (2:24)
 
 ## Dynamic Forms
 
@@ -88,6 +89,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 
 ## Helpdesk
 
+- [Helpdesk settings: categories, response times, templates and switches](Admin-Tutorial--helpdesk-settings) – Tour the four Helpdesk Settings tabs: Categories, SLA Targets, Response Templates and Settings, including the intake card (Pause and Resume) and the switches such as shadow mode. (2:20)
 - [Helpdesk: read the queue, open a ticket and add a note](Admin-Tutorial--helpdesk-queue-and-tickets) – Read the Helpdesk queue and its tabs (Awaiting Reply, SLA Breached, Automated & Spam, Ingest Problems), open a ticket, set its category and status, and leave an internal note. Replies stay off while shadow mode is on. (2:27)
 
 ## Site Settings & System Intelligence
@@ -95,6 +97,8 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Read the Admin Log](Admin-Tutorial--admin-log) – See who changed what in the admin, and when, and narrow the list with Filters. (1:52)
 - [Turn Maintenance Mode on and off](Admin-Tutorial--maintenance-mode) – Show visitors a maintenance message while you work on the site, then switch it off again. (1:59)
 - [Change a request limit](Admin-Tutorial--request-limits) – Read the Request Limits page and raise one limit safely when visitors are being refused. (2:20)
+- [Manage AI assistant connections](Admin-Tutorial--mcp-connections) – See which AI assistants may work in the admin, read their call log, and answer an approval request. (2:05)
+- [Tour of Service Credentials](Admin-Tutorial--service-credentials) – See where the admin keeps the logins for outside services, tab by tab, without entering any secret. (2:18)
 
 ---
 How these videos are made: a scripted browser records a local demo site, a synthetic voice reads the narration, and the captions come from the same text. If the admin changes, a video can be re-recorded from its script.
