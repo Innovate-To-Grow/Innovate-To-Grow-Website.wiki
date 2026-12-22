@@ -1,9 +1,5 @@
 # Add a member
 
-https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-a-member.mp4
-
-https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/videos/add-a-member.mp4
-
 > Create a new member record, with their name, organization and a verified email address.
 
 **Section:** Members · **Where:** Members & Authentication → Members → + (Add) · **Length:** 1:50
