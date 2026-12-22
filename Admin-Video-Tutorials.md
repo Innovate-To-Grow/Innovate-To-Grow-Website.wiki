@@ -24,11 +24,11 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Export the members to Excel](Admin-Tutorial--export-members) – Download every member as an Excel file, see which columns it holds, and learn why the file needs careful handling. (1:26)
 - [Find and edit a member](Admin-Tutorial--find-and-edit-a-member) – Search the Members list, narrow it with Filters, open a member, change a detail, and read the History of the change. (1:44)
 - [Import members from a spreadsheet](Admin-Tutorial--import-members) – Upload a spreadsheet to add many people at once, review what each row would do, and confirm the import. (2:31)
-- [Member emails and the Account active, Verified and Subscribed boxes](Admin-Tutorial--member-emails-and-flags) – Learn the three yes-or-no settings of a member, the Primary, Secondary and Other email types, and how to add an address and read a phone number's boxes. (2:04)
 - [Review a member import before it is applied](Admin-Tutorial--review-a-member-import) – Read the review page of an import, decide the rows that need a decision, confirm, and find the import again in the history. (2:47)
 - [Switch a member's primary email](Admin-Tutorial--switch-primary-email) – Make another verified address the member's primary email, read what the switch changes and what it does not, and check the History entry. (1:38)
 - [Deactivate or delete a member](Admin-Tutorial--deactivate-or-delete-a-member) – Stop a member from signing in without deleting anything, delete a member for good, and see the lockout protection on your own account. (1:51)
 - [Find emails and phone numbers in Emails & Phones](Admin-Tutorial--emails-and-phones) – Search every address and phone number without opening a member, find the ones that belong to nobody, and read the phone sign-in status. (1:41)
+- [Invite a new Admin](Admin-Tutorial--invite-an-admin) – Send an Admin invitation by email, see the message the person receives and the page where they create their account, and check the result in the admin. (1:46)
 - [Log in as a member](Admin-Tutorial--login-as-a-member) – Open a regular member's record, use Login as Member to see the website exactly as that person sees it, then sign out and return to the admin. (2:13)
 - [Member Sheet Sync settings and logs](Admin-Tutorial--member-sheet-sync) – See the Member Sheet Sync settings, start a sync from the Members list, and read the Sync Logs. The demo has no Google account, so the sync fails on purpose. (1:50)
 
@@ -78,6 +78,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Registrations and tickets](Admin-Tutorial--event-registrations) – Find the people who registered for an event, email them their tickets, and export the list. (2:24)
 - [Show and hide the winners](Admin-Tutorial--winners) – Choose how the winners look on the event page, then reveal them to visitors, and hide them again. (2:03)
 - [Project Resources](Admin-Tutorial--project-resources) – Tour the page that pulls past projects from a Google Sheet: the connection card, auto sync, shared links and the sync logs. (2:11)
+- [Registration sheet sync](Admin-Tutorial--registration-sheet-sync) – Tour the page that copies an event's registrations into a Google Sheet: connection, timing, columns and history. (2:08)
 
 ## Dynamic Forms
 
@@ -89,13 +90,14 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 
 ## Helpdesk
 
+- [Helpdesk settings: categories, response times, templates and switches](Admin-Tutorial--helpdesk-settings) – Tour the four Helpdesk Settings tabs: Categories, SLA Targets, Response Templates and Settings, including the intake card (Pause and Resume) and the switches such as shadow mode. (2:12)
 - [Helpdesk: read the queue, open a ticket and add a note](Admin-Tutorial--helpdesk-queue-and-tickets) – Read the Helpdesk queue and its tabs (Awaiting Reply, SLA Breached, Automated & Spam, Ingest Problems), open a ticket, set its category and status, and leave an internal note. Replies stay off while shadow mode is on. (2:27)
 
 ## Site Settings & System Intelligence
 
-- [Read the Admin Log](Admin-Tutorial--admin-log) – See who changed what in the admin, and when, and narrow the list with Filters. (1:52)
 - [Turn Maintenance Mode on and off](Admin-Tutorial--maintenance-mode) – Show visitors a maintenance message while you work on the site, then switch it off again. (1:59)
 - [Change a request limit](Admin-Tutorial--request-limits) – Read the Request Limits page and raise one limit safely when visitors are being refused. (2:20)
+- [Manage AI assistant connections](Admin-Tutorial--mcp-connections) – See which AI assistants may work in the admin, read their call log, and answer an approval request. (2:05)
 - [Tour of Service Credentials](Admin-Tutorial--service-credentials) – See where the admin keeps the logins for outside services, tab by tab, without entering any secret. (2:18)
 - [Tour of System Intelligence](Admin-Tutorial--system-intelligence) – See where the site's AI assistant keeps its provider, its settings and its usage numbers. (2:11)
 

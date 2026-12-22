@@ -2,13 +2,13 @@
 
 > Tour the four Helpdesk Settings tabs: Categories, SLA Targets, Response Templates and Settings, including the intake card (Pause and Resume) and the switches such as shadow mode.
 
-**Section:** Helpdesk · **Where:** Helpdesk → Settings · **Length:** 2:20
+**Section:** Helpdesk · **Where:** Helpdesk → Settings · **Length:** 2:12
 
 ## Watch
 
 [![Helpdesk settings: categories, response times, templates and switches – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/helpdesk-settings-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/helpdesk-settings.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/helpdesk-settings.mp4)** (MP4, 4.58 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/helpdesk-settings.mp4)** (MP4, 4.47 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
@@ -17,7 +17,7 @@ _The videos use a demo copy of the site with made-up people and example.com addr
 1. In the menu, under **Helpdesk**, click **Settings**. It opens on the **Settings** tab; the other tabs are **Categories**, **SLA Targets** and **Response Templates**.
 2. **Categories** sort the tickets. Each has an **Is active** switch and an **Order**. A category that tickets still use is switched off, not deleted.
 3. **SLA Targets** give each priority a **First response within** and a **Resolution within** time.
-4. **Response Templates** are canned replies, each linked to a category. Click one to open it.
+4. **Response Templates** are canned replies. Each can name a category, so it is listed first on tickets of that category. Click one to open it.
 5. Words in curly braces, such as `{ticket}` and `{requester_name}`, are replaced when the template is inserted.
 6. Back on the list, click the **Settings** tab. The card on top, **Intake: reading the Inbox**, shows its status, the last and next scan, and the messages waiting to be imported.
 7. **Pause intake** stops reading the Inbox and keeps its place; **Resume intake** carries on. **Read older mail again** looks further back. **Scan now** asks for a scan at once.

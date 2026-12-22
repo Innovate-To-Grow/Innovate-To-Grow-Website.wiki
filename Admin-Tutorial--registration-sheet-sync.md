@@ -2,13 +2,13 @@
 
 > Tour the page that copies an event's registrations into a Google Sheet: connection, timing, columns and history.
 
-**Section:** Events & Schedule · **Where:** Events → Events & Registrations → Manage sync · **Length:** 2:24
+**Section:** Events & Schedule · **Where:** Events → Events & Registrations → Manage sync · **Length:** 2:08
 
 ## Watch
 
 [![Registration sheet sync – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/registration-sheet-sync-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/registration-sheet-sync.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/registration-sheet-sync.mp4)** (MP4, 5.04 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/registration-sheet-sync.mp4)** (MP4, 5.01 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
