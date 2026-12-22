@@ -21,6 +21,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 
 - [Sign in to the admin](Admin-Tutorial--sign-in-to-the-admin) – Sign in to the I2G Admin with a password or with an emailed code, and sign out again. (2:06)
 - [Tour of the admin](Admin-Tutorial--tour-of-the-admin) – Find your way around the I2G Admin: the menu, the search box, the home page, lists, the confirmation step and History. (2:36)
+- [Change your password](Admin-Tutorial--change-your-password) – Change your own Admin password from the account menu, see the rules the page enforces, and sign in again with the new password. (2:46)
 
 ## Members
 
@@ -45,7 +46,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 - [Choose who receives an email](Admin-Tutorial--choose-the-audience) – Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients. (2:46)
 - [Personalize an email](Admin-Tutorial--personalize-an-email) – Greet each reader by name and give each one a personal sign-in link, using the tags first name, last name, full name and login link. (2:23)
 - [Send a test email](Admin-Tutorial--send-a-test-email) – Check an email on yourself before it goes to everyone: preview it, then send a copy of the campaign that goes only to your own address. (2:27)
-- [Broadcast SMS: write a text-message campaign and check who gets it](Admin-Tutorial--broadcast-sms) – Write a text-message campaign, see the length and cost estimate, preview the recipients, find the confirmation page, and read the SMS Log. (2:25)
+- [Broadcast SMS: write a text-message campaign and check who gets it](Admin-Tutorial--broadcast-sms) – Write a text-message campaign, see the length and cost estimate, preview the recipients, find the confirmation page, and read the SMS Log. (0:00)
 - [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:36)
 - [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, read why a method is not ready, send a test through it, and learn what Use for email and Configure do. (2:04)
 - [Send a campaign again: duplicate and resume](Admin-Tutorial--duplicate-and-retry-a-campaign) – A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back. (2:26)
