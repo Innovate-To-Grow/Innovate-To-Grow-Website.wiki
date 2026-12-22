@@ -1,6 +1,8 @@
 # Add a member
 
-<video controls width="720" src="https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-a-member.mp4"></video>
+https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-a-member.mp4
+
+https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/videos/add-a-member.mp4
 
 > Create a new member record, with their name, organization and a verified email address.
 
