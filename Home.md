@@ -84,4 +84,8 @@ To update a page, edit its source Markdown file in the repository.
 - [Code Quality Rules](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--standards--code-quality)
 - [Repository Structure](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--standards--repository-structure)
 
+## Admin Tutorials
+
+- [Admin video tutorials](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--admin-tutorials--readme)
+
 [Project README](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/blob/main/README.md)
