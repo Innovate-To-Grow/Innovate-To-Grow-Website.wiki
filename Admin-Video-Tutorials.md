@@ -37,7 +37,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 - [Invite a new Admin](Admin-Tutorial--invite-an-admin) – Send an Admin invitation by email, see the message the person receives and the page where they create their account, and check the result in the admin. (1:46)
 - [Log in as a member](Admin-Tutorial--login-as-a-member) – Open a regular member's record, use Login as Member to see the website exactly as that person sees it, then sign out and return to the admin. (2:13)
 - [Verify a member's phone by SMS code](Admin-Tutorial--verify-a-phone-by-sms-code) – Send a verification code to a member's phone from the Phones list, type the code the member reads back to you, and see the number become verified. (2:02)
-- [Member Sheet Sync settings and logs](Admin-Tutorial--member-sheet-sync) – See the Member Sheet Sync settings, start a sync from the Members list, and read the Sync Logs. The demo has no Google account, so the sync fails on purpose. (1:50)
+- [Member Sheet Sync settings and logs](Admin-Tutorial--member-sheet-sync) – Set up Member Sheet Sync, copy the member list into a Google Sheet from the Members list, read the site's report and the sheet, and check the Sync Logs. The sheet is a local stand-in in this demo. (2:09)
 
 ## Campaigns & Email
 
@@ -49,7 +49,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 - [Send a test email](Admin-Tutorial--send-a-test-email) – Check an email on yourself before it goes to everyone: preview it, then send a copy of the campaign that goes only to your own address. (2:27)
 - [Broadcast SMS: write a text-message campaign and check who gets it](Admin-Tutorial--broadcast-sms) – Write a text-message campaign, see the length and cost estimate, preview the recipients, find the confirmation page, and read the SMS Log. (2:25)
 - [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:36)
-- [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, read why a method is not ready, send a test through it, and learn what Use for email and Configure do. (2:04)
+- [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, send a test through AWS SES, Microsoft Graph and the Gmail API, check that each message arrives, and switch the site to another method, all against a local stand-in for those three services. (2:43)
 - [Import an email designed in Gmail into a campaign](Admin-Tutorial--import-gmail-html-into-a-campaign) – Pull the HTML of a message from the Gmail Sent folder into a draft campaign, and check the result with Preview Email before you send anything. (2:56)
 - [Send a campaign again: duplicate and resume](Admin-Tutorial--duplicate-and-retry-a-campaign) – A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back. (2:26)
 - [Send an SMS campaign end to end: preview, confirm, watch and read the results](Admin-Tutorial--send-an-sms-campaign-end-to-end) – Preview a text-message campaign, confirm it by name, watch the progress page, and read the results on the campaign and in the SMS Log. (3:07)
@@ -90,14 +90,14 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 
 - [Check-in on the day](Admin-Tutorial--event-check-in) – Set up a check-in point for an event, and check people in with their ticket code or by name. (2:07)
 - [Create an event](Admin-Tutorial--create-an-event) – Create a new event with its dates, place, registration switches and ticket types, so people can register on the website. (2:42)
-- [Current projects and schedule](Admin-Tutorial--current-projects-and-schedule) – See where the event-day schedule comes from: the teams, the tracks, the agenda and the Google Sheet behind them. (2:19)
+- [Current projects and schedule](Admin-Tutorial--current-projects-and-schedule) – Pull the event-day schedule from its Google Sheet and see what changes: the teams, the tracks, the winners and the sync log. The sheet is a local stand-in in this demo. (3:03)
 - [Projects and semesters](Admin-Tutorial--projects-and-semesters) – Add a project, import many projects from a CSV file, and publish semesters so visitors can see them. (2:47)
 - [Publish a semester and edit its projects](Admin-Tutorial--publish-semesters-and-edit-projects) – Add a semester with its projects, complete and remove a project, then publish or unpublish semesters so visitors see only what is ready. (2:40)
 - [Registrations and tickets](Admin-Tutorial--event-registrations) – Find the people who registered for an event, email them their tickets, and export the list. (2:24)
 - [Set up the schedule for an event](Admin-Tutorial--set-up-a-schedule-for-an-event) – Add the schedule of a new event, fill in its details, sheet link and agenda lines, edit the lines, and switch the schedule to Active when it is ready. (2:40)
 - [Show and hide the winners](Admin-Tutorial--winners) – Choose how the winners look on the event page, then reveal them to visitors, and hide them again. (2:03)
-- [Project Resources](Admin-Tutorial--project-resources) – Tour the page that pulls past projects from a Google Sheet: the connection card, auto sync, shared links and the sync logs. (2:11)
-- [Registration sheet sync](Admin-Tutorial--registration-sheet-sync) – Tour the page that copies an event's registrations into a Google Sheet: connection, timing, columns and history. (2:08)
+- [Project Resources](Admin-Tutorial--project-resources) – Pull past projects from a Google Sheet into the site, read the site's own report, and see what a changed or broken sheet does. The sheet is a local stand-in in this demo. (2:55)
+- [Registration sheet sync](Admin-Tutorial--registration-sheet-sync) – Connect an event's registrations to a Google Sheet, run the first sync and read its result: the status, the history and the rows in the sheet. The sheet is a local stand-in in this demo. (3:03)
 
 ## Dynamic Forms
 
