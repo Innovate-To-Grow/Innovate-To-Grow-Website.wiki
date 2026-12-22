@@ -50,7 +50,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 - [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:36)
 - [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, read why a method is not ready, send a test through it, and learn what Use for email and Configure do. (2:04)
 - [Send a campaign again: duplicate and resume](Admin-Tutorial--duplicate-and-retry-a-campaign) – A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back. (2:26)
-- [Inbox: read the replies to your campaigns](Admin-Tutorial--inbox) – See where replies to campaigns arrive, what the Inbox page shows, and what it needs before it can show any mail. (1:36)
+- [Inbox: read and answer the replies to your campaigns](Admin-Tutorial--inbox) – Read the replies that arrive in the connected mailbox, open one, answer it from the Inbox page, and find your answer in the Sent folder. (2:36)
 - [Notification Delivery and Delivery Rates: how email and texts are sent](Admin-Tutorial--delivery-rates-and-notification-delivery) – See how email and text-message delivery is set up on Notification Delivery, and control how fast the site sends and reads on Delivery Rates. (2:18)
 - [SMS Opt-outs and SMS Settings: keep text messages safe](Admin-Tutorial--sms-settings-and-opt-outs) – Read the SMS Opt-outs list, add and lift a staff opt-out, and tour SMS Settings: opt-out footer, quiet hours, cost estimate, links and ticket texts. (2:27)
 
@@ -60,7 +60,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 - [Bounced addresses: review them and mark one undeliverable](Admin-Tutorial--bounced-addresses) – Review the Bounced addresses list, open one address, mark it undeliverable with a note, and see how a campaign then skips it. The routine to follow after each blast. (2:17)
 - [Email Monitoring: what happened to our emails](Admin-Tutorial--email-monitoring-overview) – A tour of the Email Monitoring page: the health cards, the key figures and charts, the campaign table, the tabs, and why API accepted is not delivered. (2:33)
 - [Find one email in the Email log](Admin-Tutorial--email-log) – Use the Email log tab to find a single email by its recipient, read its API status and delivery status, open its page, and filter the log by delivery result. (2:25)
-- [Amazon SES: Amazon's own delivery figures](Admin-Tutorial--amazon-ses-dashboard) – Open the Amazon SES tab of Email Monitoring and learn what its key figures, daily chart and suppression list show, why they differ from the Overview, and why they are empty without an Amazon connection. (2:24)
+- [Amazon SES: Amazon's own delivery figures](Admin-Tutorial--amazon-ses-dashboard) – Switch on the Amazon connection, then read the Amazon SES tab of Email Monitoring: key figures, the daily chart, the error types and the suppression list, shown here with sample data from a local stand-in for Amazon. (3:14)
 
 ## CMS & Website Content
 
@@ -111,8 +111,8 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 - [Turn Maintenance Mode on and off](Admin-Tutorial--maintenance-mode) – Show visitors a maintenance message while you work on the site, then switch it off again. (1:58)
 - [Change a request limit](Admin-Tutorial--request-limits) – Read the Request Limits page and raise one limit safely when visitors are being refused. (2:20)
 - [Manage AI assistant connections](Admin-Tutorial--mcp-connections) – See which AI assistants may work in the admin, read their call log, and answer an approval request. (2:05)
+- [Set up and try System Intelligence](Admin-Tutorial--system-intelligence) – Connect the site's AI assistant to a provider and model, switch it on, ask it a question, and read the answer and its record in the logs. (3:23)
 - [Tour of Service Credentials](Admin-Tutorial--service-credentials) – See where the admin keeps the logins for outside services, tab by tab, without entering any secret. (2:18)
-- [Tour of System Intelligence](Admin-Tutorial--system-intelligence) – See where the site's AI assistant keeps its provider, its settings and its usage numbers. (2:11)
 
 ---
 How these videos are made: a scripted browser records a local demo site, a synthetic voice reads the narration, and the captions come from the same text. If the admin changes, a video can be re-recorded from its script.
