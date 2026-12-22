@@ -2,13 +2,13 @@
 
 > Open the Amazon SES tab of Email Monitoring and learn what its key figures, daily chart and suppression list show, why they differ from the Overview, and why they are empty without an Amazon connection.
 
-**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Amazon SES · **Length:** 2:28
+**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Amazon SES · **Length:** 2:24
 
 ## Watch
 
 [![Amazon SES: Amazon's own delivery figures – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/amazon-ses-dashboard-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/amazon-ses-dashboard.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/amazon-ses-dashboard.mp4)** (MP4, 4.74 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/amazon-ses-dashboard.mp4)** (MP4, 4.53 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
