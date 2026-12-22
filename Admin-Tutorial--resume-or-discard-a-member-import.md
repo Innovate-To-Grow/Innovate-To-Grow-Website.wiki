@@ -2,13 +2,13 @@
 
 > Leave an import half way, pick it up again from Imports in review, discard one, and read the import history, an import's row table and the expired state.
 
-**Section:** Members · **Where:** Members & Authentication → Members → Import Excel / Member Imports · **Length:** 2:38
+**Section:** Members · **Where:** Members & Authentication → Members → Import Excel / Member Imports · **Length:** 2:36
 
 ## Watch
 
 [![Resume or discard a member import – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/resume-or-discard-a-member-import-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/resume-or-discard-a-member-import.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/resume-or-discard-a-member-import.mp4)** (MP4, 7.67 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/resume-or-discard-a-member-import.mp4)** (MP4, 7.65 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 **In-repo copy (direct download):** [videos/resume-or-discard-a-member-import.mp4](videos/resume-or-discard-a-member-import.mp4) – the same MP4 file, stored in this wiki's own repository.
 

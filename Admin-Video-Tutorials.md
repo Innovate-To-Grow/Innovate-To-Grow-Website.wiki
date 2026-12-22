@@ -39,7 +39,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 - [Invite a new Admin](Admin-Tutorial--invite-an-admin) – Send an Admin invitation by email, see the message the person receives and the page where they create their account, and check the result in the admin. (1:46)
 - [Log in as a member](Admin-Tutorial--login-as-a-member) – Open a regular member's record, use Login as Member to see the website exactly as that person sees it, then sign out and return to the admin. (2:13)
 - [Make a member an Admin, set a photo and a password](Admin-Tutorial--admin-access-password-and-photo) – Turn a member into an Admin and take it back, upload and remove a profile photo, and set a new password from the member page. (2:45)
-- [Resume or discard a member import](Admin-Tutorial--resume-or-discard-a-member-import) – Leave an import half way, pick it up again from Imports in review, discard one, and read the import history, an import's row table and the expired state. (2:38)
+- [Resume or discard a member import](Admin-Tutorial--resume-or-discard-a-member-import) – Leave an import half way, pick it up again from Imports in review, discard one, and read the import history, an import's row table and the expired state. (2:36)
 - [Verify a member's phone by SMS code](Admin-Tutorial--verify-a-phone-by-sms-code) – Send a verification code to a member's phone from the Phones list, type the code the member reads back to you, and see the number become verified. (2:02)
 - [Member Sheet Sync settings and logs](Admin-Tutorial--member-sheet-sync) – Set up Member Sheet Sync, copy the member list into a Google Sheet from the Members list, read the site's report and the sheet, and check the Sync Logs. The sheet is a local stand-in in this demo. (2:09)
 
