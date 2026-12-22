@@ -51,6 +51,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 - [Personalize an email](Admin-Tutorial--personalize-an-email) – Greet each reader by name and give each one a personal sign-in link, using the tags first name, last name, full name and login link. (2:23)
 - [Send a test email](Admin-Tutorial--send-a-test-email) – Check an email on yourself before it goes to everyone: preview it, then send a copy of the campaign that goes only to your own address. (2:27)
 - [Broadcast SMS: write a text-message campaign and check who gets it](Admin-Tutorial--broadcast-sms) – Write a text-message campaign, see the length and cost estimate, preview the recipients, find the confirmation page, and read the SMS Log. (2:25)
+- [Choose event, staff and hand-picked audiences](Admin-Tutorial--choose-event-and-staff-audiences) – Choose the audience types for ticket holders, checked-in guests, no-shows, staff and hand-picked members, use the Manual Emails box, and check each list with Preview Recipients. (3:00)
 - [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:36)
 - [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, send a test through AWS SES, Microsoft Graph and the Gmail API, check that each message arrives, and switch the site to another method, all against a local stand-in for those three services. (2:43)
 - [Import an email designed in Gmail into a campaign](Admin-Tutorial--import-gmail-html-into-a-campaign) – Pull the HTML of a message from the Gmail Sent folder into a draft campaign, and check the result with Preview Email before you send anything. (2:56)
@@ -96,7 +97,9 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 
 ## Events & Schedule
 
+- [Add and manage registrations by hand](Admin-Tutorial--add-and-manage-registrations-by-hand) – Find registrations with the Semester and Ticket filters, add a late sign-up by hand, change a ticket, delete a registration, and see why one whose ticket was already emailed cannot be deleted. (2:51)
 - [Check-in on the day](Admin-Tutorial--event-check-in) – Set up a check-in point for an event, and check people in with their ticket code or by name. (2:07)
+- [Check-in summary, undo and export](Admin-Tutorial--check-in-summary-undo-and-export) – Read the live check-in summary, look people up, undo a check-in made by mistake, download who has checked in, and close a check-in point. (2:25)
 - [Create an event](Admin-Tutorial--create-an-event) – Create a new event with its dates, place, registration switches and ticket types, so people can register on the website. (2:42)
 - [Current projects and schedule](Admin-Tutorial--current-projects-and-schedule) – Pull the event-day schedule from its Google Sheet and see what changes: the teams, the tracks, the winners and the sync log. The sheet is a local stand-in in this demo. (3:03)
 - [Customize the winners display](Admin-Tutorial--customize-the-winners-display) – Hide the track winners, resize the text, add your own HTML blocks that fill in winners and awards by themselves, and reset the look to the defaults. (2:40)
