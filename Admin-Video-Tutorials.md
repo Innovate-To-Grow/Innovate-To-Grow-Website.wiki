@@ -8,6 +8,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 
 - **[Add a link in an email](Admin-Tutorial--add-a-link-in-an-email)** – Put links in an email: a plain web address, a link on words, a personal sign-in link, and the unsubscribe link. (2:51)
 - **[Add a member](Admin-Tutorial--add-a-member)** – Create a new member record, with their name, organization and a verified email address. (1:50)
+- **[Add an image or attachment to an email](Admin-Tutorial--add-an-image-or-attachment-to-an-email)** – Show a picture in an email by uploading it under Assets and using its Public URL, and share a file such as a PDF as a link, because emails cannot carry attachments. (2:13)
 - **[Send a broadcast email](Admin-Tutorial--send-a-broadcast-email)** – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
 - **[Sign in to the admin](Admin-Tutorial--sign-in-to-the-admin)** – Sign in to the I2G Admin with a password or with an emailed code, and sign out again. (2:06)
 - **[Tour of the admin](Admin-Tutorial--tour-of-the-admin)** – Find your way around the I2G Admin: the menu, the search box, the home page, lists, the confirmation step and History. (2:36)
@@ -20,21 +21,25 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 ## Members
 
 - [Add a member](Admin-Tutorial--add-a-member) – Create a new member record, with their name, organization and a verified email address. (1:50)
+- [Export the members to Excel](Admin-Tutorial--export-members) – Download every member as an Excel file, see which columns it holds, and learn why the file needs careful handling. (1:26)
 - [Find and edit a member](Admin-Tutorial--find-and-edit-a-member) – Search the Members list, narrow it with Filters, open a member, change a detail, and read the History of the change. (1:44)
 - [Import members from a spreadsheet](Admin-Tutorial--import-members) – Upload a spreadsheet to add many people at once, review what each row would do, and confirm the import. (2:31)
 - [Member emails and the Account active, Verified and Subscribed boxes](Admin-Tutorial--member-emails-and-flags) – Learn the three yes-or-no settings of a member, the Primary, Secondary and Other email types, and how to add an address and read a phone number's boxes. (2:04)
 - [Review a member import before it is applied](Admin-Tutorial--review-a-member-import) – Read the review page of an import, decide the rows that need a decision, confirm, and find the import again in the history. (2:54)
 - [Switch a member's primary email](Admin-Tutorial--switch-primary-email) – Make another verified address the member's primary email, read what the switch changes and what it does not, and check the History entry. (1:38)
+- [Find emails and phone numbers in Emails & Phones](Admin-Tutorial--emails-and-phones) – Search every address and phone number without opening a member, find the ones that belong to nobody, and read the phone sign-in status. (1:41)
 
 ## Campaigns & Email
 
 - [Add a link in an email](Admin-Tutorial--add-a-link-in-an-email) – Put links in an email: a plain web address, a link on words, a personal sign-in link, and the unsubscribe link. (2:51)
+- [Add an image or attachment to an email](Admin-Tutorial--add-an-image-or-attachment-to-an-email) – Show a picture in an email by uploading it under Assets and using its Public URL, and share a file such as a PDF as a link, because emails cannot carry attachments. (2:13)
 - [Send a broadcast email](Admin-Tutorial--send-a-broadcast-email) – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
 - [Choose who receives an email](Admin-Tutorial--choose-the-audience) – Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients. (2:53)
 - [Broadcast SMS: write a text-message campaign and check who gets it](Admin-Tutorial--broadcast-sms) – Write a text-message campaign, see the length and cost estimate, preview the recipients, find the confirmation page, and read the SMS Log. (2:25)
 - [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:35)
 - [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, read why a method is not ready, send a test through it, and learn what Use for email and Configure do. (2:08)
 - [Send a campaign again: duplicate and resume](Admin-Tutorial--duplicate-and-retry-a-campaign) – A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back. (2:24)
+- [Notification Delivery and Delivery Rates: how email and texts are sent](Admin-Tutorial--delivery-rates-and-notification-delivery) – See how email and text-message delivery is set up on Notification Delivery, and control how fast the site sends and reads on Delivery Rates. (2:17)
 
 ## Email Monitoring
 
@@ -42,9 +47,11 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Bounced addresses: review them and mark one undeliverable](Admin-Tutorial--bounced-addresses) – Review the Bounced addresses list, open one address, mark it undeliverable with a note, and see how a campaign then skips it. The routine to follow after each blast. (2:18)
 - [Email Monitoring: what happened to our emails](Admin-Tutorial--email-monitoring-overview) – A tour of the Email Monitoring page: the health cards, the key figures and charts, the campaign table, the tabs, and why API accepted is not delivered. (2:33)
 - [Find one email in the Email log](Admin-Tutorial--email-log) – Use the Email log tab to find a single email by its recipient, read its API status and delivery status, open its page, and filter the log by delivery result. (2:25)
+- [Amazon SES: Amazon's own delivery figures](Admin-Tutorial--amazon-ses-dashboard) – Open the Amazon SES tab of Email Monitoring and learn what its key figures, daily chart and suppression list show, why they differ from the Overview, and why they are empty without an Amazon connection. (2:28)
 
 ## CMS & Website Content
 
+- [Choose the home page and see the design settings](Admin-Tutorial--home-page-settings) – Choose which published page visitors see at the main address of the site, and find the design tokens that set its colors, fonts and sizes. (2:08)
 - [Create a page](Admin-Tutorial--create-a-page) – Add a new website page with its address, a title and two blocks, save it as a draft, then publish it. (2:10)
 - [Edit a page](Admin-Tutorial--edit-a-page) – Change the text of a website page, add and move a block, and save it with the typed confirmation. (2:21)
 - [Menus, header links and footer](Admin-Tutorial--menus-header-links-and-footer) – Add an item to the main menu, change the header links, and edit a button in the footer. (2:28)
