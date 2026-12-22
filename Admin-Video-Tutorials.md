@@ -40,7 +40,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Choose who receives an email](Admin-Tutorial--choose-the-audience) – Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients. (2:46)
 - [Personalize an email](Admin-Tutorial--personalize-an-email) – Greet each reader by name and give each one a personal sign-in link, using the tags first name, last name, full name and login link. (2:23)
 - [Send a test email](Admin-Tutorial--send-a-test-email) – Check an email on yourself before it goes to everyone: preview it, then send a copy of the campaign that goes only to your own address. (2:27)
-- [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:35)
+- [Broadcast SMS: write a text-message campaign and check who gets it](Admin-Tutorial--broadcast-sms) – Write a text-message campaign, see the length and cost estimate, preview the recipients, find the confirmation page, and read the SMS Log. (2:25)
 - [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, read why a method is not ready, send a test through it, and learn what Use for email and Configure do. (2:04)
 - [Send a campaign again: duplicate and resume](Admin-Tutorial--duplicate-and-retry-a-campaign) – A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back. (2:28)
 - [Inbox: read the replies to your campaigns](Admin-Tutorial--inbox) – See where replies to campaigns arrive, what the Inbox page shows, and what it needs before it can show any mail. (1:36)
@@ -73,7 +73,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 
 - [Check-in on the day](Admin-Tutorial--event-check-in) – Set up a check-in point for an event, and check people in with their ticket code or by name. (2:07)
 - [Create an event](Admin-Tutorial--create-an-event) – Create a new event with its dates, place, registration switches and ticket types, so people can register on the website. (2:42)
-- [Current projects and schedule](Admin-Tutorial--current-projects-and-schedule) – See where the event-day schedule comes from: the teams, the tracks, the agenda and the Google Sheet behind them. (2:22)
+- [Projects and semesters](Admin-Tutorial--projects-and-semesters) – Add a project, import many projects from a CSV file, and publish semesters so visitors can see them. (2:47)
 - [Registrations and tickets](Admin-Tutorial--event-registrations) – Find the people who registered for an event, email them their tickets, and export the list. (2:24)
 - [Show and hide the winners](Admin-Tutorial--winners) – Choose how the winners look on the event page, then reveal them to visitors, and hide them again. (2:03)
 - [Project Resources](Admin-Tutorial--project-resources) – Tour the page that pulls past projects from a Google Sheet: the connection card, auto sync, shared links and the sync logs. (2:11)
@@ -98,7 +98,6 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Turn Maintenance Mode on and off](Admin-Tutorial--maintenance-mode) – Show visitors a maintenance message while you work on the site, then switch it off again. (1:59)
 - [Change a request limit](Admin-Tutorial--request-limits) – Read the Request Limits page and raise one limit safely when visitors are being refused. (2:20)
 - [Manage AI assistant connections](Admin-Tutorial--mcp-connections) – See which AI assistants may work in the admin, read their call log, and answer an approval request. (2:05)
-- [Tour of Service Credentials](Admin-Tutorial--service-credentials) – See where the admin keeps the logins for outside services, tab by tab, without entering any secret. (2:18)
 - [Tour of System Intelligence](Admin-Tutorial--system-intelligence) – See where the site's AI assistant keeps its provider, its settings and its usage numbers. (2:11)
 
 ---

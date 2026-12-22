@@ -8,27 +8,25 @@
 
 [![Broadcast SMS: write a text-message campaign and check who gets it – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/broadcast-sms-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/broadcast-sms.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/broadcast-sms.mp4)** (MP4, 4.42 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/broadcast-sms.mp4)** (MP4, 4.7 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
 ## Steps
 
-1. Welcome. In this tutorial you will learn how to write a text-message campaign, check who will get it, and read the results.
-2. Open Broadcast Campaigns, then click the Broadcast SMS tab.
-3. Each row is one text-message campaign. Volunteer day was partly sent: six texts went out and one failed.
-4. The box at the top says SMS is not configured. This demo has no text-message service, so it can prepare campaigns but not send them.
-5. Click the plus button to write a new campaign.
-6. Phone eligibility decides whose numbers count. Verified opt-ins are confirmed numbers of people who agreed to texts. Any verified phone also allows numbers that never subscribed.
-7. Audience type works as in Broadcast Email. We keep SMS Subscribers. Exclude audience would remove people from the list.
-8. Give the campaign a name, then type the message.
-9. Under the message, the counter shows the length, the segments and the estimated cost. The opt-out footer is added for you.
-10. Click Save and continue editing. Saving asks you to confirm: type the word shown on the page, and click Confirm Adding.
-11. The draft is saved. Click Preview Recipients to see exactly who would get it: six people, with their numbers.
-12. Send SMS Campaign leads, through a preview, to this confirmation page. It shows the cost and asks for the campaign name. We stop here.
-13. Back in the list, open the SMS Log tab, and hide the menu with the panel icon to make room.
-14. Each row is one person and one text. Failed shows the reason. Opted out means the person replied STOP, so nothing was sent.
-15. That is how you prepare a text-message campaign. Before any real send, check the audience, the cost and the confirmation page.
+1. Open **Broadcast Campaigns**, then click the **Broadcast SMS** tab.
+2. Each row is one text-message campaign.
+3. A box at the top tells you whether the text-message service is configured.
+4. Click the **plus** button to write a new campaign.
+5. **Phone eligibility** decides whose numbers count. **Verified opt-ins** are confirmed numbers of people who agreed to texts. **Any verified phone** also allows numbers that never subscribed.
+6. **Audience type** works as in Broadcast Email. **Exclude audience** removes people from the list.
+7. Give the campaign a name, then type the message.
+8. Under the message, the counter shows the length, the segments and the estimated cost. The opt-out footer is added for you.
+9. Click **Save and continue editing**, type the word shown on the page, and click **Confirm Adding**.
+10. Click **Preview Recipients** to see exactly who would get the text, with their numbers.
+11. **Send SMS Campaign** leads, through a preview, to a confirmation page that shows the cost and asks for the campaign name. Check it carefully before you confirm.
+12. Open the **SMS Log** tab. Use the panel icon to hide the menu and make room.
+13. Each row is one person and one text. **Failed** shows the reason. **Opted out** means the person replied STOP, so nothing was sent.
 
 ## Tips
 
