@@ -69,7 +69,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 - [Bounced addresses: filter the list and act on many addresses at once](Admin-Tutorial--bounced-addresses-filters-and-bulk-actions) – Find the addresses that need a decision with the tabs, search and filters, then dismiss, reopen, suppress and clear suppression, several addresses at a time with the Review page. (3:04)
 - [Bounced addresses: fix the member behind a bounced address](Admin-Tutorial--bounced-addresses-member-fixes) – From a bounced address's own page, make the member's other verified address the primary, replace the address, delete it, or deactivate the account instead of deleting it. (2:44)
 - [Follow one campaign's delivery: the Delivery monitoring page](Admin-Tutorial--campaign-delivery-monitoring) – Open a sent campaign's Delivery monitoring page to see how many emails were accepted, which ones bounced or have an unknown result, and why, and find the same page from the Overview. (3:03)
-- [Resend to one bounced address](Admin-Tutorial--retry-one-bounced-address) – Prepare a one-address retry draft from a bounced address whose mailbox was full, check it, send it, look at the result, and learn when a retry is the right answer and when it is not. (2:30)
+- [Resend to one bounced address](Admin-Tutorial--retry-one-bounced-address) – Prepare a one-address retry draft from a bounced address whose mailbox was full, check it, send it, look at the result, and learn when a retry is the right answer and when it is not. (2:33)
 - [Resume sending after a pause](Admin-Tutorial--resume-sending-after-a-pause) – When the mail server asks the site to slow down, sending is paused. See the pause on Delivery Operations and Delivery Rates, then use Reset Smart rate and Resume sending. (1:51)
 - [Amazon SES: Amazon's own delivery figures](Admin-Tutorial--amazon-ses-dashboard) – Switch on the Amazon connection, then read the Amazon SES tab of Email Monitoring: key figures, the daily chart, the error types and the suppression list, shown here with sample data from a local stand-in for Amazon. (3:14)
 
@@ -126,12 +126,14 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 ## Helpdesk
 
 - [Helpdesk: merge duplicates, mark spam and delete tickets](Admin-Tutorial--merge-spam-and-delete-tickets) – Clean up the Helpdesk queue: merge duplicate tickets into the oldest, mark an advertising message as spam, and delete a test ticket, each behind a typed confirmation word. (2:35)
+- [Helpdesk: reply to a requester from the ticket page](Admin-Tutorial--reply-to-a-ticket) – Answer a requester from their ticket: insert a response template, send the reply, watch the background worker deliver it, and read the message that arrives, all against a local stand-in for Microsoft Graph. (2:19)
 - [Helpdesk: resolve, close and reopen tickets](Admin-Tutorial--resolve-close-and-reopen-tickets) – Find a ticket by its number, set its priority, resolve it with a resolution code on its page or in bulk, then close tickets, reopen one, and mark tickets read or unread. (3:03)
 - [Helpdesk settings: categories, response times, templates and switches](Admin-Tutorial--helpdesk-settings) – Tour the four Helpdesk Settings tabs: Categories, SLA Targets, Response Templates and Settings, including the intake card (Pause and Resume) and the switches such as shadow mode. (2:12)
 - [Helpdesk: read the queue, open a ticket and add a note](Admin-Tutorial--helpdesk-queue-and-tickets) – Read the Helpdesk queue and its tabs (Awaiting Reply, SLA Breached, Automated & Spam, Ingest Problems), open a ticket, set its category and status, and leave an internal note. Replies stay off while shadow mode is on. (2:27)
 
 ## Site Settings & System Intelligence
 
+- [Microsoft Graph: renew the certificate and run the access checks](Admin-Tutorial--graph-certificate-and-access-checks) – Install a renewed Microsoft Graph certificate, download its public file, run the access check and read its evidence, check the granted permissions, roll back, and see the emergency removal, all against a local stand-in for Microsoft. (3:01)
 - [Read the Admin Log](Admin-Tutorial--admin-log) – See who changed what in the admin, and when, and narrow the list with Filters. (1:52)
 - [Turn Maintenance Mode on and off](Admin-Tutorial--maintenance-mode) – Show visitors a maintenance message while you work on the site, then switch it off again. (1:58)
 - [Change a request limit](Admin-Tutorial--request-limits) – Read the Request Limits page and raise one limit safely when visitors are being refused. (2:20)
