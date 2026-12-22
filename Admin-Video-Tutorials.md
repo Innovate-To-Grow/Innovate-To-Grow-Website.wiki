@@ -4,14 +4,16 @@ Short narrated videos (English, with captions) that show how to do the everyday 
 
 The videos use a demo copy of the site with made-up people and `example.com` addresses; no real data or real email is ever shown or sent. Each page has the video link, a numbered summary of the steps, tips, warnings, and what the demo could not show.
 
+GitHub cannot play videos inside a wiki page, so each page shows a thumbnail that links to the MP4 file: it opens in your browser or downloads, depending on the browser. Any video player can open it.
+
 ## Start here
 
-- **[Add a link in an email](Admin-Tutorial--add-a-link-in-an-email)** – Put links in an email: a plain web address, a link on words, a personal sign-in link, and the unsubscribe link. (2:51)
-- **[Add a member](Admin-Tutorial--add-a-member)** – Create a new member record, with their name, organization and a verified email address. (1:50)
-- **[Add an image or attachment to an email](Admin-Tutorial--add-an-image-or-attachment-to-an-email)** – Show a picture in an email by uploading it under Assets and using its Public URL, and share a file such as a PDF as a link, because emails cannot carry attachments. (2:13)
-- **[Send a broadcast email](Admin-Tutorial--send-a-broadcast-email)** – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
 - **[Sign in to the admin](Admin-Tutorial--sign-in-to-the-admin)** – Sign in to the I2G Admin with a password or with an emailed code, and sign out again. (2:06)
 - **[Tour of the admin](Admin-Tutorial--tour-of-the-admin)** – Find your way around the I2G Admin: the menu, the search box, the home page, lists, the confirmation step and History. (2:36)
+- **[Add a member](Admin-Tutorial--add-a-member)** – Create a new member record, with their name, organization and a verified email address. (1:50)
+- **[Send a broadcast email](Admin-Tutorial--send-a-broadcast-email)** – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
+- **[Add a link in an email](Admin-Tutorial--add-a-link-in-an-email)** – Put links in an email: a plain web address, a link on words, a personal sign-in link, and the unsubscribe link. (2:51)
+- **[Add an image or attachment to an email](Admin-Tutorial--add-an-image-or-attachment-to-an-email)** – Show a picture in an email by uploading it under Assets and using its Public URL, and share a file such as a PDF as a link, because emails cannot carry attachments. (2:13)
 
 ## Getting started
 
@@ -55,7 +57,6 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Bounced addresses: review them and mark one undeliverable](Admin-Tutorial--bounced-addresses) – Review the Bounced addresses list, open one address, mark it undeliverable with a note, and see how a campaign then skips it. The routine to follow after each blast. (2:17)
 - [Email Monitoring: what happened to our emails](Admin-Tutorial--email-monitoring-overview) – A tour of the Email Monitoring page: the health cards, the key figures and charts, the campaign table, the tabs, and why API accepted is not delivered. (2:33)
 - [Find one email in the Email log](Admin-Tutorial--email-log) – Use the Email log tab to find a single email by its recipient, read its API status and delivery status, open its page, and filter the log by delivery result. (2:25)
-- [Amazon SES: Amazon's own delivery figures](Admin-Tutorial--amazon-ses-dashboard) – Open the Amazon SES tab of Email Monitoring and learn what its key figures, daily chart and suppression list show, why they differ from the Overview, and why they are empty without an Amazon connection. (2:24)
 
 ## CMS & Website Content
 
