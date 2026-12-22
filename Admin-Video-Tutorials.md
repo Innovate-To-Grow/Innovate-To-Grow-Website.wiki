@@ -30,6 +30,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Deactivate or delete a member](Admin-Tutorial--deactivate-or-delete-a-member) – Stop a member from signing in without deleting anything, delete a member for good, and see the lockout protection on your own account. (1:51)
 - [Find emails and phone numbers in Emails & Phones](Admin-Tutorial--emails-and-phones) – Search every address and phone number without opening a member, find the ones that belong to nobody, and read the phone sign-in status. (1:41)
 - [Invite a new Admin](Admin-Tutorial--invite-an-admin) – Send an Admin invitation by email, see the message the person receives and the page where they create their account, and check the result in the admin. (1:46)
+- [Member Sheet Sync settings and logs](Admin-Tutorial--member-sheet-sync) – See the Member Sheet Sync settings, start a sync from the Members list, and read the Sync Logs. The demo has no Google account, so the sync fails on purpose. (1:50)
 
 ## Campaigns & Email
 
@@ -37,6 +38,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Add an image or attachment to an email](Admin-Tutorial--add-an-image-or-attachment-to-an-email) – Show a picture in an email by uploading it under Assets and using its Public URL, and share a file such as a PDF as a link, because emails cannot carry attachments. (2:13)
 - [Send a broadcast email](Admin-Tutorial--send-a-broadcast-email) – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
 - [Choose who receives an email](Admin-Tutorial--choose-the-audience) – Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients. (2:53)
+- [Personalize an email](Admin-Tutorial--personalize-an-email) – Greet each reader by name and give each one a personal sign-in link, using the tags first name, last name, full name and login link. (2:22)
 - [Send a test email](Admin-Tutorial--send-a-test-email) – Check an email on yourself before it goes to everyone: preview it, then send a copy of the campaign that goes only to your own address. (2:27)
 - [Broadcast SMS: write a text-message campaign and check who gets it](Admin-Tutorial--broadcast-sms) – Write a text-message campaign, see the length and cost estimate, preview the recipients, find the confirmation page, and read the SMS Log. (2:25)
 - [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:35)
@@ -64,13 +66,14 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Sponsors and the Partners & Sponsors wall](Admin-Tutorial--sponsors) – Scan the projects for new sponsors, add a logo and website, hide a sponsor, and add one by hand. (2:43)
 - [Upload and use images and files](Admin-Tutorial--upload-and-use-assets) – Upload an image to the Assets tab, give it a clear name, find it again, and use it in a page. (2:14)
 - [Embed widgets and allowed hosts](Admin-Tutorial--embed-widgets) – Create an embed widget that another website can show, then allow a new host for embedded content. (2:25)
-- [Import and export pages, and edit custom CSS](Admin-Tutorial--import-export-pages-and-custom-css) – Save pages to a JSON file and load them back with a preview, then edit the site's custom CSS and restore an earlier version. (3:07)
+- [Read the page analytics](Admin-Tutorial--page-analytics) – Read the summary cards, charts and top lists of page views, then look at single views by day and by search. (2:20)
 
 ## Events & Schedule
 
 - [Check-in on the day](Admin-Tutorial--event-check-in) – Set up a check-in point for an event, and check people in with their ticket code or by name. (2:07)
 - [Create an event](Admin-Tutorial--create-an-event) – Create a new event with its dates, place, registration switches and ticket types, so people can register on the website. (2:42)
 - [Current projects and schedule](Admin-Tutorial--current-projects-and-schedule) – See where the event-day schedule comes from: the teams, the tracks, the agenda and the Google Sheet behind them. (2:22)
+- [Projects and semesters](Admin-Tutorial--projects-and-semesters) – Add a project, import many projects from a CSV file, and publish semesters so visitors can see them. (2:50)
 - [Registrations and tickets](Admin-Tutorial--event-registrations) – Find the people who registered for an event, email them their tickets, and export the list. (2:24)
 - [Show and hide the winners](Admin-Tutorial--winners) – Choose how the winners look on the event page, then reveal them to visitors, and hide them again. (2:03)
 
@@ -86,6 +89,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 
 - [Read the Admin Log](Admin-Tutorial--admin-log) – See who changed what in the admin, and when, and narrow the list with Filters. (1:52)
 - [Turn Maintenance Mode on and off](Admin-Tutorial--maintenance-mode) – Show visitors a maintenance message while you work on the site, then switch it off again. (1:59)
+- [Change a request limit](Admin-Tutorial--request-limits) – Read the Request Limits page and raise one limit safely when visitors are being refused. (2:20)
 
 ---
 How these videos are made: a scripted browser records a local demo site, a synthetic voice reads the narration, and the captions come from the same text. If the admin changes, a video can be re-recorded from its script.
