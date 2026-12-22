@@ -67,6 +67,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 - [Create a page](Admin-Tutorial--create-a-page) – Add a new website page with its address, a title and two blocks, save it as a draft, then publish it. (2:10)
 - [Edit a page](Admin-Tutorial--edit-a-page) – Change the text of a website page, add and move a block, and save it with the typed confirmation. (2:21)
 - [Menus, header links and footer](Admin-Tutorial--menus-header-links-and-footer) – Add an item to the main menu, change the header links, and edit a button in the footer. (2:28)
+- [Merge duplicate sponsors and hide a sponsor](Admin-Tutorial--merge-duplicate-sponsors) – Find one organization listed under several spellings, merge it into a single sponsor, and hide a sponsor, or just one year of it. (2:41)
 - [News articles, feeds and sync logs](Admin-Tutorial--news-articles-and-feeds) – See where the website's news comes from: the articles, the feed sources that supply them, and the sync logs. Add a feed source and learn to read a log. (2:27)
 - [Short links and redirects](Admin-Tutorial--route-redirects) – Create a redirect that sends visitors from one address of the website to another page, then switch it on. (2:11)
 - [Sponsors and the Partners & Sponsors wall](Admin-Tutorial--sponsors) – Scan the projects for new sponsors, add a logo and website, hide a sponsor, and add one by hand. (2:43)
@@ -81,6 +82,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 - [Create an event](Admin-Tutorial--create-an-event) – Create a new event with its dates, place, registration switches and ticket types, so people can register on the website. (2:42)
 - [Current projects and schedule](Admin-Tutorial--current-projects-and-schedule) – See where the event-day schedule comes from: the teams, the tracks, the agenda and the Google Sheet behind them. (2:19)
 - [Projects and semesters](Admin-Tutorial--projects-and-semesters) – Add a project, import many projects from a CSV file, and publish semesters so visitors can see them. (2:47)
+- [Publish a semester and edit its projects](Admin-Tutorial--publish-semesters-and-edit-projects) – Add a semester with its projects, complete and remove a project, then publish or unpublish semesters so visitors see only what is ready. (2:40)
 - [Registrations and tickets](Admin-Tutorial--event-registrations) – Find the people who registered for an event, email them their tickets, and export the list. (2:24)
 - [Show and hide the winners](Admin-Tutorial--winners) – Choose how the winners look on the event page, then reveal them to visitors, and hide them again. (2:03)
 - [Project Resources](Admin-Tutorial--project-resources) – Tour the page that pulls past projects from a Google Sheet: the connection card, auto sync, shared links and the sync logs. (2:11)
@@ -88,11 +90,14 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 
 ## Dynamic Forms
 
+- [Choose the right question type in a form](Admin-Tutorial--form-question-types) – Pick the right question type for each thing you ask, fill in the settings a question can have, and reorder, copy or delete questions. (2:34)
 - [Create a form](Admin-Tutorial--create-a-form) – Build a new form for the website: give it a title, add questions from the palette, choose its settings and save it as a draft. (2:43)
 - [Publish, schedule, close and archive a form](Admin-Tutorial--publish-a-form) – Follow a form through its life: publish it so visitors can answer, schedule it to open later, close it, reopen it and archive it. (2:13)
 - [Put a form on a page](Admin-Tutorial--put-a-form-on-a-page) – Add a Dynamic Form block to a website page, pick the form, set how it looks, save, and check where the form is used. (2:00)
 - [Read form responses and export them](Admin-Tutorial--form-responses-and-exports) – Open the responses to a form, search them, read one in full, mark it reviewed, quarantine a file, then export all responses to a file. (2:07)
+- [Shape a form with sections, page breaks, headings and dividers](Admin-Tutorial--form-layout-and-page-breaks) – Split a long form into sections and pages with layout items: Section, Page break, Heading, Description and Divider. (2:01)
 - [Choose who sees a form's responses, and read the Audit Log](Admin-Tutorial--form-access-and-audit-log) – Give Admins rights on one form on its Access page, see the safeguard that keeps one manager, then read the form's history in the Audit Log. (2:03)
+- [Copy a form: duplicate it, export its design and import it again](Admin-Tutorial--duplicate-export-and-import-a-form) – Duplicate a form, save its questions as a design file, create a form from a design file, bring back an archived form and delete a copy you no longer need. (2:32)
 
 ## Helpdesk
 
