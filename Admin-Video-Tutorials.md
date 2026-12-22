@@ -25,11 +25,11 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Find and edit a member](Admin-Tutorial--find-and-edit-a-member) – Search the Members list, narrow it with Filters, open a member, change a detail, and read the History of the change. (1:44)
 - [Import members from a spreadsheet](Admin-Tutorial--import-members) – Upload a spreadsheet to add many people at once, review what each row would do, and confirm the import. (2:31)
 - [Member emails and the Account active, Verified and Subscribed boxes](Admin-Tutorial--member-emails-and-flags) – Learn the three yes-or-no settings of a member, the Primary, Secondary and Other email types, and how to add an address and read a phone number's boxes. (2:04)
-- [Review a member import before it is applied](Admin-Tutorial--review-a-member-import) – Read the review page of an import, decide the rows that need a decision, confirm, and find the import again in the history. (2:54)
 - [Switch a member's primary email](Admin-Tutorial--switch-primary-email) – Make another verified address the member's primary email, read what the switch changes and what it does not, and check the History entry. (1:38)
 - [Deactivate or delete a member](Admin-Tutorial--deactivate-or-delete-a-member) – Stop a member from signing in without deleting anything, delete a member for good, and see the lockout protection on your own account. (1:51)
 - [Find emails and phone numbers in Emails & Phones](Admin-Tutorial--emails-and-phones) – Search every address and phone number without opening a member, find the ones that belong to nobody, and read the phone sign-in status. (1:41)
 - [Invite a new Admin](Admin-Tutorial--invite-an-admin) – Send an Admin invitation by email, see the message the person receives and the page where they create their account, and check the result in the admin. (1:46)
+- [Log in as a member](Admin-Tutorial--login-as-a-member) – Open a regular member's record, use Login as Member to see the website exactly as that person sees it, then sign out and return to the admin. (2:13)
 - [Member Sheet Sync settings and logs](Admin-Tutorial--member-sheet-sync) – See the Member Sheet Sync settings, start a sync from the Members list, and read the Sync Logs. The demo has no Google account, so the sync fails on purpose. (1:50)
 
 ## Campaigns & Email
@@ -40,8 +40,8 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Choose who receives an email](Admin-Tutorial--choose-the-audience) – Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients. (2:46)
 - [Personalize an email](Admin-Tutorial--personalize-an-email) – Greet each reader by name and give each one a personal sign-in link, using the tags first name, last name, full name and login link. (2:23)
 - [Send a test email](Admin-Tutorial--send-a-test-email) – Check an email on yourself before it goes to everyone: preview it, then send a copy of the campaign that goes only to your own address. (2:27)
-- [Broadcast SMS: write a text-message campaign and check who gets it](Admin-Tutorial--broadcast-sms) – Write a text-message campaign, see the length and cost estimate, preview the recipients, find the confirmation page, and read the SMS Log. (2:25)
 - [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:35)
+- [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, read why a method is not ready, send a test through it, and learn what Use for email and Configure do. (2:04)
 - [Send a campaign again: duplicate and resume](Admin-Tutorial--duplicate-and-retry-a-campaign) – A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back. (2:28)
 - [Inbox: read the replies to your campaigns](Admin-Tutorial--inbox) – See where replies to campaigns arrive, what the Inbox page shows, and what it needs before it can show any mail. (1:36)
 - [Notification Delivery and Delivery Rates: how email and texts are sent](Admin-Tutorial--delivery-rates-and-notification-delivery) – See how email and text-message delivery is set up on Notification Delivery, and control how fast the site sends and reads on Delivery Rates. (2:17)
@@ -74,8 +74,8 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Check-in on the day](Admin-Tutorial--event-check-in) – Set up a check-in point for an event, and check people in with their ticket code or by name. (2:07)
 - [Create an event](Admin-Tutorial--create-an-event) – Create a new event with its dates, place, registration switches and ticket types, so people can register on the website. (2:42)
 - [Current projects and schedule](Admin-Tutorial--current-projects-and-schedule) – See where the event-day schedule comes from: the teams, the tracks, the agenda and the Google Sheet behind them. (2:22)
-- [Projects and semesters](Admin-Tutorial--projects-and-semesters) – Add a project, import many projects from a CSV file, and publish semesters so visitors can see them. (2:50)
 - [Registrations and tickets](Admin-Tutorial--event-registrations) – Find the people who registered for an event, email them their tickets, and export the list. (2:24)
+- [Show and hide the winners](Admin-Tutorial--winners) – Choose how the winners look on the event page, then reveal them to visitors, and hide them again. (2:03)
 - [Project Resources](Admin-Tutorial--project-resources) – Tour the page that pulls past projects from a Google Sheet: the connection card, auto sync, shared links and the sync logs. (2:11)
 - [Registration sheet sync](Admin-Tutorial--registration-sheet-sync) – Tour the page that copies an event's registrations into a Google Sheet: connection, timing, columns and history. (2:24)
 
@@ -99,6 +99,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Change a request limit](Admin-Tutorial--request-limits) – Read the Request Limits page and raise one limit safely when visitors are being refused. (2:20)
 - [Manage AI assistant connections](Admin-Tutorial--mcp-connections) – See which AI assistants may work in the admin, read their call log, and answer an approval request. (2:05)
 - [Tour of Service Credentials](Admin-Tutorial--service-credentials) – See where the admin keeps the logins for outside services, tab by tab, without entering any secret. (2:18)
+- [Tour of System Intelligence](Admin-Tutorial--system-intelligence) – See where the site's AI assistant keeps its provider, its settings and its usage numbers. (2:11)
 
 ---
 How these videos are made: a scripted browser records a local demo site, a synthetic voice reads the narration, and the captions come from the same text. If the admin changes, a video can be re-recorded from its script.

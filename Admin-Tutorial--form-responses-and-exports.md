@@ -8,7 +8,7 @@
 
 [![Read form responses and export them – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-responses-and-exports-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-responses-and-exports.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-responses-and-exports.mp4)** (MP4, 3.86 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-responses-and-exports.mp4)** (MP4, 3.83 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
@@ -44,7 +44,6 @@ _The videos use a demo copy of the site with made-up people and example.com addr
 ## What the demo could not show
 
 - Every response in the video is a sample response created for the demo. Visitors cannot send real responses because the public website is not running.
-- The demo web server has no background worker attached, so the export page says the export is being built now and it finishes at once. On the live site an export is queued and prepared in the background.
 - The file that the browser saves when you click Download is not shown in the video.
 
 ---

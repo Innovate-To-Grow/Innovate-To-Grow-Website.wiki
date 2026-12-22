@@ -8,7 +8,7 @@
 
 [![Show and hide the winners – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/winners-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/winners.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/winners.mp4)** (MP4, 5.37 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/winners.mp4)** (MP4, 5.52 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
@@ -41,7 +41,7 @@ _The videos use a demo copy of the site with made-up people and example.com addr
 
 ## What the demo could not show
 
-- The Preview next to the settings cannot be drawn in this practice site, so it stays on Loading the preview. On your live site it shows the winners section the way visitors will see it.
+- The Preview next to the settings cannot be drawn in this practice site: it shows a Preview unavailable message and stays empty. On your live site it shows the winners section the way visitors will see it.
 - The teams and winners are sample data loaded in advance. No Google Sheet was read.
 
 ---
