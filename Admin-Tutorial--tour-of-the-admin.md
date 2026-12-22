@@ -2,13 +2,13 @@
 
 > Find your way around the I2G Admin: the menu, the search box, the home page, lists, the confirmation step and History.
 
-**Section:** Getting started · **Where:** Left menu → search box → home page → a list page → a record → History; header and name menu · **Length:** 2:35
+**Section:** Getting started · **Where:** Left menu → search box → home page → a list page → a record → History; header and name menu · **Length:** 2:41
 
 ## Watch
 
 [![Tour of the admin – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/tour-of-the-admin-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/tour-of-the-admin.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/tour-of-the-admin.mp4)** (MP4, 4.08 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/tour-of-the-admin.mp4)** (MP4, 4.42 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
@@ -26,7 +26,8 @@ _The videos use a demo copy of the site with made-up people and example.com addr
 10. Before anything is saved, the admin shows what will change and asks you to type the word it shows. Type it and click Confirm Changing.
 11. A green message confirms the change. Click History to see the record's changes.
 12. History lists each change: when it happened, who made it and what changed.
-13. The System button at the top right changes the colours. The menu under your name has View site, Change password and Log out.
+13. The System button at the top right changes the colours: light, dark, or the same as your computer.
+14. The menu under your name has View site, Change password and Log out.
 
 ## Tips
 
