@@ -2,7 +2,7 @@
 
 > Read the review page of an import, decide the rows that need a decision, confirm, and find the import again in the history.
 
-**Section:** Members · **Where:** Members & Authentication → Members → Import Excel → Review; Members → Member Imports tab · **Length:** 2:54
+**Section:** Members · **Where:** Members & Authentication → Members → Import Excel → Review; Members → Member Imports tab · **Length:** 2:47
 
 ## Watch
 

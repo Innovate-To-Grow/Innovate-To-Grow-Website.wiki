@@ -2,33 +2,31 @@
 
 > Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → Email Log / Login Links tabs · **Length:** 2:35
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → Email Log / Login Links tabs · **Length:** 2:36
 
 ## Watch
 
 [![Email Log and Login Links – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-log-and-login-links-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-log-and-login-links.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-log-and-login-links.mp4)** (MP4, 5.04 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-log-and-login-links.mp4)** (MP4, 5.32 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
 ## Steps
 
-1. Welcome. In this tutorial you will learn how to find out what happened to an email, and how to manage the sign-in links that campaigns carry.
-2. Open Broadcast Campaigns. The tabs along the top cover everything about campaigns. Click Email Log.
-3. The Email Log has one row for every email sent to one person. To make room for all the columns, click the small panel icon to hide the menu.
-4. Say Ibrahim tells you he never received the December newsletter. Type his name in the search box, and press Enter.
-5. There it is. For the December newsletter the status is Failed, and the Error column says why: the receiving mail server was too busy. So he really did not get it.
-6. Now Noah says he did not get it either. Search for Noah.
-7. Noah only has a row for the November newsletter. There is no row for December at all, which means he was not in its audience, for example because he unsubscribed.
-8. To see problems for everyone, clear the search, open Filters, and choose a status. Paused by delivery limits shows the emails that have not gone out yet.
-9. These two emails are held back, not lost. They can be sent later from the campaign list, as another tutorial shows.
-10. Click Login Links. Campaign emails can carry a personal link that signs the person in with one click. Each row is one link.
-11. The Status column shows whether a link is Active, Used or Expired. Active means it still works.
-12. Used means the person already clicked it. Expired means its date has passed. A link works like a password, so by default it can be used only once.
-13. If a campaign went to the wrong people, you can cancel its links. Tick the rows, choose Revoke selected login links, and click Run.
-14. The links expire at once, and their status changes to Expired.
-15. To cancel every link of a campaign at once, use the action Revoke login links in the campaign list. That is all.
+1. Open **Broadcast Campaigns** and click the **Email Log** tab.
+2. The Email Log has one row for every email sent to one person. Click the small panel icon next to the page title to hide the menu and make room for the columns.
+3. To find what happened to one person's email, type their name in the search box and press Enter.
+4. Read the **Status** and **Error** columns. **Failed** with an error means the receiving mail server did not accept the email.
+5. Search for another person.
+6. A person with no row for a campaign was not in its audience, for example because they unsubscribed.
+7. To see problems for everyone, clear the search, open **Filters**, and choose a status such as **Paused by delivery limits**.
+8. Paused emails are held back, not lost. They can be sent later from the campaign list.
+9. Click the **Login Links** tab. Campaign emails can carry a personal link that signs the person in with one click. Each row is one link.
+10. The **Status** column shows whether a link is **Active**, **Used** or **Expired**. **Active** means it still works.
+11. **Used** means the person already clicked the link. **Expired** means its date has passed.
+12. To cancel links, tick the rows, choose **Revoke selected login links**, and click **Run**.
+13. The links expire at once, and their status changes to **Expired**.
 
 ## Tips
 
