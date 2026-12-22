@@ -6,6 +6,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 
 ## Start here
 
+- **[Add a link in an email](Admin-Tutorial--add-a-link-in-an-email)** – Put links in an email: a plain web address, a link on words, a personal sign-in link, and the unsubscribe link. (2:51)
 - **[Add a member](Admin-Tutorial--add-a-member)** – Create a new member record, with their name, organization and a verified email address. (1:50)
 - **[Send a broadcast email](Admin-Tutorial--send-a-broadcast-email)** – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
 - **[Sign in to the admin](Admin-Tutorial--sign-in-to-the-admin)** – Sign in to the I2G Admin with a password or with an emailed code, and sign out again. (2:06)
@@ -21,10 +22,12 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Add a member](Admin-Tutorial--add-a-member) – Create a new member record, with their name, organization and a verified email address. (1:50)
 - [Find and edit a member](Admin-Tutorial--find-and-edit-a-member) – Search the Members list, narrow it with Filters, open a member, change a detail, and read the History of the change. (1:44)
 - [Import members from a spreadsheet](Admin-Tutorial--import-members) – Upload a spreadsheet to add many people at once, review what each row would do, and confirm the import. (2:31)
+- [Member emails and the Account active, Verified and Subscribed boxes](Admin-Tutorial--member-emails-and-flags) – Learn the three yes-or-no settings of a member, the Primary, Secondary and Other email types, and how to add an address and read a phone number's boxes. (2:04)
 - [Review a member import before it is applied](Admin-Tutorial--review-a-member-import) – Read the review page of an import, decide the rows that need a decision, confirm, and find the import again in the history. (2:54)
 
 ## Campaigns & Email
 
+- [Add a link in an email](Admin-Tutorial--add-a-link-in-an-email) – Put links in an email: a plain web address, a link on words, a personal sign-in link, and the unsubscribe link. (2:51)
 - [Send a broadcast email](Admin-Tutorial--send-a-broadcast-email) – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
 - [Choose who receives an email](Admin-Tutorial--choose-the-audience) – Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients. (2:53)
 - [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:35)
@@ -41,6 +44,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 
 - [Create a page](Admin-Tutorial--create-a-page) – Add a new website page with its address, a title and two blocks, save it as a draft, then publish it. (2:10)
 - [Edit a page](Admin-Tutorial--edit-a-page) – Change the text of a website page, add and move a block, and save it with the typed confirmation. (2:21)
+- [Menus, header links and footer](Admin-Tutorial--menus-header-links-and-footer) – Add an item to the main menu, change the header links, and edit a button in the footer. (2:28)
 - [News articles, feeds and sync logs](Admin-Tutorial--news-articles-and-feeds) – See where the website's news comes from: the articles, the feed sources that supply them, and the sync logs. Add a feed source and learn to read a log. (2:27)
 - [Short links and redirects](Admin-Tutorial--route-redirects) – Create a redirect that sends visitors from one address of the website to another page, then switch it on. (2:11)
 - [Sponsors and the Partners & Sponsors wall](Admin-Tutorial--sponsors) – Scan the projects for new sponsors, add a logo and website, hide a sponsor, and add one by hand. (2:43)
@@ -48,6 +52,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 
 ## Events & Schedule
 
+- [Check-in on the day](Admin-Tutorial--event-check-in) – Set up a check-in point for an event, and check people in with their ticket code or by name. (2:07)
 - [Create an event](Admin-Tutorial--create-an-event) – Create a new event with its dates, place, registration switches and ticket types, so people can register on the website. (2:42)
 - [Registrations and tickets](Admin-Tutorial--event-registrations) – Find the people who registered for an event, email them their tickets, and export the list. (2:24)
 
