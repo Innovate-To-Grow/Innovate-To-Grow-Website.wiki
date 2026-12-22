@@ -52,10 +52,9 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 ## Email Monitoring
 
 - [Bounce reports: how the site collects and shows them](Admin-Tutorial--bounce-reports) – Read the Bounce processing card, pause and resume scanning, read older mail again with Rescan since, and understand the Bounce reports tab: categories and how each report was matched. (2:25)
-- [Bounced addresses: review them and mark one undeliverable](Admin-Tutorial--bounced-addresses) – Review the Bounced addresses list, open one address, mark it undeliverable with a note, and see how a campaign then skips it. The routine to follow after each blast. (2:18)
+- [Bounced addresses: review them and mark one undeliverable](Admin-Tutorial--bounced-addresses) – Review the Bounced addresses list, open one address, mark it undeliverable with a note, and see how a campaign then skips it. The routine to follow after each blast. (2:17)
 - [Email Monitoring: what happened to our emails](Admin-Tutorial--email-monitoring-overview) – A tour of the Email Monitoring page: the health cards, the key figures and charts, the campaign table, the tabs, and why API accepted is not delivered. (2:33)
 - [Find one email in the Email log](Admin-Tutorial--email-log) – Use the Email log tab to find a single email by its recipient, read its API status and delivery status, open its page, and filter the log by delivery result. (2:25)
-- [Amazon SES: Amazon's own delivery figures](Admin-Tutorial--amazon-ses-dashboard) – Open the Amazon SES tab of Email Monitoring and learn what its key figures, daily chart and suppression list show, why they differ from the Overview, and why they are empty without an Amazon connection. (2:28)
 
 ## CMS & Website Content
 
@@ -92,6 +91,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 
 ## Helpdesk
 
+- [Helpdesk settings: categories, response times, templates and switches](Admin-Tutorial--helpdesk-settings) – Tour the four Helpdesk Settings tabs: Categories, SLA Targets, Response Templates and Settings, including the intake card (Pause and Resume) and the switches such as shadow mode. (2:12)
 - [Helpdesk: read the queue, open a ticket and add a note](Admin-Tutorial--helpdesk-queue-and-tickets) – Read the Helpdesk queue and its tabs (Awaiting Reply, SLA Breached, Automated & Spam, Ingest Problems), open a ticket, set its category and status, and leave an internal note. Replies stay off while shadow mode is on. (2:27)
 
 ## Site Settings & System Intelligence
