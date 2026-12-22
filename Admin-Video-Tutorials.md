@@ -37,7 +37,6 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Add a link in an email](Admin-Tutorial--add-a-link-in-an-email) – Put links in an email: a plain web address, a link on words, a personal sign-in link, and the unsubscribe link. (2:51)
 - [Add an image or attachment to an email](Admin-Tutorial--add-an-image-or-attachment-to-an-email) – Show a picture in an email by uploading it under Assets and using its Public URL, and share a file such as a PDF as a link, because emails cannot carry attachments. (2:13)
 - [Send a broadcast email](Admin-Tutorial--send-a-broadcast-email) – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
-- [Choose who receives an email](Admin-Tutorial--choose-the-audience) – Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients. (2:53)
 - [Personalize an email](Admin-Tutorial--personalize-an-email) – Greet each reader by name and give each one a personal sign-in link, using the tags first name, last name, full name and login link. (2:22)
 - [Send a test email](Admin-Tutorial--send-a-test-email) – Check an email on yourself before it goes to everyone: preview it, then send a copy of the campaign that goes only to your own address. (2:27)
 - [Broadcast SMS: write a text-message campaign and check who gets it](Admin-Tutorial--broadcast-sms) – Write a text-message campaign, see the length and cost estimate, preview the recipients, find the confirmation page, and read the SMS Log. (2:25)
@@ -46,6 +45,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Send a campaign again: duplicate and resume](Admin-Tutorial--duplicate-and-retry-a-campaign) – A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back. (2:24)
 - [Inbox: read the replies to your campaigns](Admin-Tutorial--inbox) – See where replies to campaigns arrive, what the Inbox page shows, and what it needs before it can show any mail. (1:36)
 - [Notification Delivery and Delivery Rates: how email and texts are sent](Admin-Tutorial--delivery-rates-and-notification-delivery) – See how email and text-message delivery is set up on Notification Delivery, and control how fast the site sends and reads on Delivery Rates. (2:17)
+- [SMS Opt-outs and SMS Settings: keep text messages safe](Admin-Tutorial--sms-settings-and-opt-outs) – Read the SMS Opt-outs list, add and lift a staff opt-out, and tour SMS Settings: opt-out footer, quiet hours, cost estimate, links and ticket texts. (2:27)
 
 ## Email Monitoring
 
@@ -66,6 +66,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Sponsors and the Partners & Sponsors wall](Admin-Tutorial--sponsors) – Scan the projects for new sponsors, add a logo and website, hide a sponsor, and add one by hand. (2:43)
 - [Upload and use images and files](Admin-Tutorial--upload-and-use-assets) – Upload an image to the Assets tab, give it a clear name, find it again, and use it in a page. (2:14)
 - [Embed widgets and allowed hosts](Admin-Tutorial--embed-widgets) – Create an embed widget that another website can show, then allow a new host for embedded content. (2:25)
+- [Import and export pages, and edit custom CSS](Admin-Tutorial--import-export-pages-and-custom-css) – Save pages to a JSON file and load them back with a preview, then edit the site's custom CSS and restore an earlier version. (2:48)
 - [Read the page analytics](Admin-Tutorial--page-analytics) – Read the summary cards, charts and top lists of page views, then look at single views by day and by search. (2:20)
 
 ## Events & Schedule
@@ -84,6 +85,10 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Put a form on a page](Admin-Tutorial--put-a-form-on-a-page) – Add a Dynamic Form block to a website page, pick the form, set how it looks, save, and check where the form is used. (2:00)
 - [Read form responses and export them](Admin-Tutorial--form-responses-and-exports) – Open the responses to a form, search them, read one in full, mark it reviewed, quarantine a file, then export all responses to a file. (2:07)
 - [Choose who sees a form's responses, and read the Audit Log](Admin-Tutorial--form-access-and-audit-log) – Give Admins rights on one form on its Access page, see the safeguard that keeps one manager, then read the form's history in the Audit Log. (2:03)
+
+## Helpdesk
+
+- [Helpdesk: read the queue, open a ticket and add a note](Admin-Tutorial--helpdesk-queue-and-tickets) – Read the Helpdesk queue and its tabs (Awaiting Reply, SLA Breached, Automated & Spam, Ingest Problems), open a ticket, set its category and status, and leave an internal note. Replies stay off while shadow mode is on. (2:27)
 
 ## Site Settings & System Intelligence
 
