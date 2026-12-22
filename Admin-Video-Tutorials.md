@@ -140,6 +140,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 ## Site Settings & System Intelligence
 
 - [Approve, revoke and roll back AI assistant calls](Admin-Tutorial--approve-revoke-and-roll-back-mcp-calls) – Approve a risky request from an AI assistant, undo what it changed from the call log, and revoke its access. (3:09)
+- [Gmail API: install a renewed key, run the access check, and remove the key in an emergency](Admin-Tutorial--gmail-api-key-install-and-check) – Install a renewed Google service-account key for the Gmail API, see Google refuse a wrong key, run the access check and read its evidence, and see the emergency removal, all against a local stand-in for Google. (3:13)
 - [Microsoft Graph: renew the certificate and run the access checks](Admin-Tutorial--graph-certificate-and-access-checks) – Install a renewed Microsoft Graph certificate, download its public file, run the access check and read its evidence, check the granted permissions, roll back, and see the emergency removal, all against a local stand-in for Microsoft. (3:01)
 - [Read the Admin Log](Admin-Tutorial--admin-log) – See who changed what in the admin, and when, and narrow the list with Filters. (1:52)
 - [Turn Maintenance Mode on and off](Admin-Tutorial--maintenance-mode) – Show visitors a maintenance message while you work on the site, then switch it off again. (1:58)
