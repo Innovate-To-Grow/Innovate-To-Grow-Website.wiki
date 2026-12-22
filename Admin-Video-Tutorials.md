@@ -27,6 +27,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Member emails and the Account active, Verified and Subscribed boxes](Admin-Tutorial--member-emails-and-flags) – Learn the three yes-or-no settings of a member, the Primary, Secondary and Other email types, and how to add an address and read a phone number's boxes. (2:04)
 - [Review a member import before it is applied](Admin-Tutorial--review-a-member-import) – Read the review page of an import, decide the rows that need a decision, confirm, and find the import again in the history. (2:54)
 - [Switch a member's primary email](Admin-Tutorial--switch-primary-email) – Make another verified address the member's primary email, read what the switch changes and what it does not, and check the History entry. (1:38)
+- [Deactivate or delete a member](Admin-Tutorial--deactivate-or-delete-a-member) – Stop a member from signing in without deleting anything, delete a member for good, and see the lockout protection on your own account. (1:51)
 - [Find emails and phone numbers in Emails & Phones](Admin-Tutorial--emails-and-phones) – Search every address and phone number without opening a member, find the ones that belong to nobody, and read the phone sign-in status. (1:41)
 - [Invite a new Admin](Admin-Tutorial--invite-an-admin) – Send an Admin invitation by email, see the message the person receives and the page where they create their account, and check the result in the admin. (1:46)
 
@@ -36,6 +37,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Add an image or attachment to an email](Admin-Tutorial--add-an-image-or-attachment-to-an-email) – Show a picture in an email by uploading it under Assets and using its Public URL, and share a file such as a PDF as a link, because emails cannot carry attachments. (2:13)
 - [Send a broadcast email](Admin-Tutorial--send-a-broadcast-email) – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
 - [Choose who receives an email](Admin-Tutorial--choose-the-audience) – Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients. (2:53)
+- [Send a test email](Admin-Tutorial--send-a-test-email) – Check an email on yourself before it goes to everyone: preview it, then send a copy of the campaign that goes only to your own address. (2:27)
 - [Broadcast SMS: write a text-message campaign and check who gets it](Admin-Tutorial--broadcast-sms) – Write a text-message campaign, see the length and cost estimate, preview the recipients, find the confirmation page, and read the SMS Log. (2:25)
 - [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:35)
 - [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, read why a method is not ready, send a test through it, and learn what Use for email and Configure do. (2:08)
@@ -62,6 +64,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Sponsors and the Partners & Sponsors wall](Admin-Tutorial--sponsors) – Scan the projects for new sponsors, add a logo and website, hide a sponsor, and add one by hand. (2:43)
 - [Upload and use images and files](Admin-Tutorial--upload-and-use-assets) – Upload an image to the Assets tab, give it a clear name, find it again, and use it in a page. (2:14)
 - [Embed widgets and allowed hosts](Admin-Tutorial--embed-widgets) – Create an embed widget that another website can show, then allow a new host for embedded content. (2:25)
+- [Import and export pages, and edit custom CSS](Admin-Tutorial--import-export-pages-and-custom-css) – Save pages to a JSON file and load them back with a preview, then edit the site's custom CSS and restore an earlier version. (3:07)
 
 ## Events & Schedule
 
@@ -82,6 +85,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 ## Site Settings & System Intelligence
 
 - [Read the Admin Log](Admin-Tutorial--admin-log) – See who changed what in the admin, and when, and narrow the list with Filters. (1:52)
+- [Turn Maintenance Mode on and off](Admin-Tutorial--maintenance-mode) – Show visitors a maintenance message while you work on the site, then switch it off again. (1:59)
 
 ---
 How these videos are made: a scripted browser records a local demo site, a synthetic voice reads the narration, and the captions come from the same text. If the admin changes, a video can be re-recorded from its script.
