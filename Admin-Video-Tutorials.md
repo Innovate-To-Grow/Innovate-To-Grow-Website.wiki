@@ -6,6 +6,8 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 
 GitHub cannot play videos inside a wiki page, so each page shows a thumbnail that links to the MP4 file: it opens in your browser or downloads, depending on the browser. Any video player can open it.
 
+The video files are also stored in this wiki itself, in the `videos/` folder of the wiki's git repository (`videos/<tutorial-name>.mp4`); each tutorial page links to its in-repo copy next to the release download.
+
 ## Start here
 
 - **[Sign in to the admin](Admin-Tutorial--sign-in-to-the-admin)** – Sign in to the I2G Admin with a password or with an emailed code, and sign out again. (2:06)
