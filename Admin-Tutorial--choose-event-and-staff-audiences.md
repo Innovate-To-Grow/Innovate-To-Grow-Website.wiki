@@ -8,7 +8,7 @@
 
 [![Choose event, staff and hand-picked audiences – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-event-and-staff-audiences-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-event-and-staff-audiences.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-event-and-staff-audiences.mp4)** (MP4, 8.01 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-event-and-staff-audiences.mp4)** (MP4, 7.94 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 **In-repo copy (direct download):** [videos/choose-event-and-staff-audiences.mp4](videos/choose-event-and-staff-audiences.mp4) – the same MP4 file, stored in this wiki's own repository.
 
