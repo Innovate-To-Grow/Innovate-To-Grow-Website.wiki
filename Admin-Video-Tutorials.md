@@ -107,6 +107,7 @@ The video files are also stored in this wiki itself, in the `videos/` folder of 
 - [Projects and semesters](Admin-Tutorial--projects-and-semesters) – Add a project, import many projects from a CSV file, and publish semesters so visitors can see them. (2:47)
 - [Publish a semester and edit its projects](Admin-Tutorial--publish-semesters-and-edit-projects) – Add a semester with its projects, complete and remove a project, then publish or unpublish semesters so visitors see only what is ready. (2:40)
 - [Registrations and tickets](Admin-Tutorial--event-registrations) – Find the people who registered for an event, email them their tickets, and export the list. (2:24)
+- [Send tickets and export registrations](Admin-Tutorial--send-tickets-and-export-registrations) – Email every registrant their ticket with Send All Tickets, learn the limit that applies to big events, and export the registrations to an Excel file. (2:50)
 - [Set up the schedule for an event](Admin-Tutorial--set-up-a-schedule-for-an-event) – Add the schedule of a new event, fill in its details, sheet link and agenda lines, edit the lines, and switch the schedule to Active when it is ready. (2:40)
 - [Show and hide the winners](Admin-Tutorial--winners) – Choose how the winners look on the event page, then reveal them to visitors, and hide them again. (2:03)
 - [Project Resources](Admin-Tutorial--project-resources) – Pull past projects from a Google Sheet into the site, read the site's own report, and see what a changed or broken sheet does. The sheet is a local stand-in in this demo. (2:55)
