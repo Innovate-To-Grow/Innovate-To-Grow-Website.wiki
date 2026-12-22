@@ -6,35 +6,41 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 
 ## Start here
 
+- **[Add a link in an email](Admin-Tutorial--add-a-link-in-an-email)** – Put links in an email: a plain web address, a link on words, a personal sign-in link, and the unsubscribe link. (2:50)
 - **[Add a member](Admin-Tutorial--add-a-member)** – Create a new member record, with their name, organization and a verified email address. (1:50)
 - **[Send a broadcast email](Admin-Tutorial--send-a-broadcast-email)** – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
 - **[Sign in to the admin](Admin-Tutorial--sign-in-to-the-admin)** – Sign in to the I2G Admin with a password or with an emailed code, and sign out again. (2:06)
-- **[Tour of the admin](Admin-Tutorial--tour-of-the-admin)** – Find your way around the I2G Admin: the menu, the search box, the home page, lists, the confirmation step and History. (2:35)
 
 ## Getting started
 
 - [Sign in to the admin](Admin-Tutorial--sign-in-to-the-admin) – Sign in to the I2G Admin with a password or with an emailed code, and sign out again. (2:06)
-- [Tour of the admin](Admin-Tutorial--tour-of-the-admin) – Find your way around the I2G Admin: the menu, the search box, the home page, lists, the confirmation step and History. (2:35)
 
 ## Members
 
 - [Add a member](Admin-Tutorial--add-a-member) – Create a new member record, with their name, organization and a verified email address. (1:50)
 - [Import members from a spreadsheet](Admin-Tutorial--import-members) – Upload a spreadsheet to add many people at once, review what each row would do, and confirm the import. (2:31)
+- [Review a member import before it is applied](Admin-Tutorial--review-a-member-import) – Read the review page of an import, decide the rows that need a decision, confirm, and find the import again in the history. (2:54)
 
 ## Campaigns & Email
 
+- [Add a link in an email](Admin-Tutorial--add-a-link-in-an-email) – Put links in an email: a plain web address, a link on words, a personal sign-in link, and the unsubscribe link. (2:50)
 - [Send a broadcast email](Admin-Tutorial--send-a-broadcast-email) – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
 - [Choose who receives an email](Admin-Tutorial--choose-the-audience) – Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients. (2:53)
+- [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:35)
+- [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, read why a method is not ready, send a test through it, and learn what Use for email and Configure do. (2:08)
 - [Send a campaign again: duplicate and resume](Admin-Tutorial--duplicate-and-retry-a-campaign) – A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back. (2:24)
 
 ## Email Monitoring
 
 - [Email Monitoring: what happened to our emails](Admin-Tutorial--email-monitoring-overview) – A tour of the Email Monitoring page: the health cards, the key figures and charts, the campaign table, the tabs, and why API accepted is not delivered. (2:33)
+- [Find one email in the Email log](Admin-Tutorial--email-log) – Use the Email log tab to find a single email by its recipient, read its API status and delivery status, open its page, and filter the log by delivery result. (2:25)
 
 ## CMS & Website Content
 
 - [Create a page](Admin-Tutorial--create-a-page) – Add a new website page with its address, a title and two blocks, save it as a draft, then publish it. (2:10)
 - [Edit a page](Admin-Tutorial--edit-a-page) – Change the text of a website page, add and move a block, and save it with the typed confirmation. (2:21)
+- [Short links and redirects](Admin-Tutorial--route-redirects) – Create a redirect that sends visitors from one address of the website to another page, then switch it on. (2:11)
+- [Sponsors and the Partners & Sponsors wall](Admin-Tutorial--sponsors) – Scan the projects for new sponsors, add a logo and website, hide a sponsor, and add one by hand. (2:43)
 - [Upload and use images and files](Admin-Tutorial--upload-and-use-assets) – Upload an image to the Assets tab, give it a clear name, find it again, and use it in a page. (2:14)
 
 ## Events & Schedule
@@ -46,6 +52,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Create a form](Admin-Tutorial--create-a-form) – Build a new form for the website: give it a title, add questions from the palette, choose its settings and save it as a draft. (2:43)
 - [Publish, schedule, close and archive a form](Admin-Tutorial--publish-a-form) – Follow a form through its life: publish it so visitors can answer, schedule it to open later, close it, reopen it and archive it. (2:13)
 - [Put a form on a page](Admin-Tutorial--put-a-form-on-a-page) – Add a Dynamic Form block to a website page, pick the form, set how it looks, save, and check where the form is used. (2:00)
+- [Read form responses and export them](Admin-Tutorial--form-responses-and-exports) – Open the responses to a form, search them, read one in full, mark it reviewed, quarantine a file, then export all responses to a file. (2:07)
 
 ---
 How these videos are made: a scripted browser records a local demo site, a synthetic voice reads the narration, and the captions come from the same text. If the admin changes, a video can be re-recorded from its script.
