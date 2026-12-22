@@ -10,12 +10,10 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - **[Add a member](Admin-Tutorial--add-a-member)** – Create a new member record, with their name, organization and a verified email address. (1:50)
 - **[Send a broadcast email](Admin-Tutorial--send-a-broadcast-email)** – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
 - **[Sign in to the admin](Admin-Tutorial--sign-in-to-the-admin)** – Sign in to the I2G Admin with a password or with an emailed code, and sign out again. (2:06)
-- **[Tour of the admin](Admin-Tutorial--tour-of-the-admin)** – Find your way around the I2G Admin: the menu, the search box, the home page, lists, the confirmation step and History. (2:41)
 
 ## Getting started
 
 - [Sign in to the admin](Admin-Tutorial--sign-in-to-the-admin) – Sign in to the I2G Admin with a password or with an emailed code, and sign out again. (2:06)
-- [Tour of the admin](Admin-Tutorial--tour-of-the-admin) – Find your way around the I2G Admin: the menu, the search box, the home page, lists, the confirmation step and History. (2:41)
 
 ## Members
 
