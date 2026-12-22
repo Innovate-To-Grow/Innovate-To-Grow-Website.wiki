@@ -10,10 +10,12 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - **[Add a member](Admin-Tutorial--add-a-member)** – Create a new member record, with their name, organization and a verified email address. (1:50)
 - **[Send a broadcast email](Admin-Tutorial--send-a-broadcast-email)** – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
 - **[Sign in to the admin](Admin-Tutorial--sign-in-to-the-admin)** – Sign in to the I2G Admin with a password or with an emailed code, and sign out again. (2:06)
+- **[Tour of the admin](Admin-Tutorial--tour-of-the-admin)** – Find your way around the I2G Admin: the menu, the search box, the home page, lists, the confirmation step and History. (2:36)
 
 ## Getting started
 
 - [Sign in to the admin](Admin-Tutorial--sign-in-to-the-admin) – Sign in to the I2G Admin with a password or with an emailed code, and sign out again. (2:06)
+- [Tour of the admin](Admin-Tutorial--tour-of-the-admin) – Find your way around the I2G Admin: the menu, the search box, the home page, lists, the confirmation step and History. (2:36)
 
 ## Members
 
@@ -22,12 +24,14 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Import members from a spreadsheet](Admin-Tutorial--import-members) – Upload a spreadsheet to add many people at once, review what each row would do, and confirm the import. (2:31)
 - [Member emails and the Account active, Verified and Subscribed boxes](Admin-Tutorial--member-emails-and-flags) – Learn the three yes-or-no settings of a member, the Primary, Secondary and Other email types, and how to add an address and read a phone number's boxes. (2:04)
 - [Review a member import before it is applied](Admin-Tutorial--review-a-member-import) – Read the review page of an import, decide the rows that need a decision, confirm, and find the import again in the history. (2:54)
+- [Switch a member's primary email](Admin-Tutorial--switch-primary-email) – Make another verified address the member's primary email, read what the switch changes and what it does not, and check the History entry. (1:38)
 
 ## Campaigns & Email
 
 - [Add a link in an email](Admin-Tutorial--add-a-link-in-an-email) – Put links in an email: a plain web address, a link on words, a personal sign-in link, and the unsubscribe link. (2:51)
 - [Send a broadcast email](Admin-Tutorial--send-a-broadcast-email) – Write an email campaign, check who will receive it, preview it, send it and follow the progress. (3:31)
 - [Choose who receives an email](Admin-Tutorial--choose-the-audience) – Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients. (2:53)
+- [Broadcast SMS: write a text-message campaign and check who gets it](Admin-Tutorial--broadcast-sms) – Write a text-message campaign, see the length and cost estimate, preview the recipients, find the confirmation page, and read the SMS Log. (2:25)
 - [Email Log and Login Links](Admin-Tutorial--email-log-and-login-links) – Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry. (2:35)
 - [Email Sending Method: choose and test the service that sends email](Admin-Tutorial--email-sending-method) – See which service sends all site email, read why a method is not ready, send a test through it, and learn what Use for email and Configure do. (2:08)
 - [Send a campaign again: duplicate and resume](Admin-Tutorial--duplicate-and-retry-a-campaign) – A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back. (2:24)
@@ -35,6 +39,7 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 ## Email Monitoring
 
 - [Bounce reports: how the site collects and shows them](Admin-Tutorial--bounce-reports) – Read the Bounce processing card, pause and resume scanning, read older mail again with Rescan since, and understand the Bounce reports tab: categories and how each report was matched. (2:25)
+- [Bounced addresses: review them and mark one undeliverable](Admin-Tutorial--bounced-addresses) – Review the Bounced addresses list, open one address, mark it undeliverable with a note, and see how a campaign then skips it. The routine to follow after each blast. (2:18)
 - [Email Monitoring: what happened to our emails](Admin-Tutorial--email-monitoring-overview) – A tour of the Email Monitoring page: the health cards, the key figures and charts, the campaign table, the tabs, and why API accepted is not delivered. (2:33)
 - [Find one email in the Email log](Admin-Tutorial--email-log) – Use the Email log tab to find a single email by its recipient, read its API status and delivery status, open its page, and filter the log by delivery result. (2:25)
 
@@ -47,11 +52,13 @@ The videos use a demo copy of the site with made-up people and `example.com` add
 - [Short links and redirects](Admin-Tutorial--route-redirects) – Create a redirect that sends visitors from one address of the website to another page, then switch it on. (2:11)
 - [Sponsors and the Partners & Sponsors wall](Admin-Tutorial--sponsors) – Scan the projects for new sponsors, add a logo and website, hide a sponsor, and add one by hand. (2:43)
 - [Upload and use images and files](Admin-Tutorial--upload-and-use-assets) – Upload an image to the Assets tab, give it a clear name, find it again, and use it in a page. (2:14)
+- [Embed widgets and allowed hosts](Admin-Tutorial--embed-widgets) – Create an embed widget that another website can show, then allow a new host for embedded content. (2:25)
 
 ## Events & Schedule
 
 - [Check-in on the day](Admin-Tutorial--event-check-in) – Set up a check-in point for an event, and check people in with their ticket code or by name. (2:07)
 - [Create an event](Admin-Tutorial--create-an-event) – Create a new event with its dates, place, registration switches and ticket types, so people can register on the website. (2:42)
+- [Current projects and schedule](Admin-Tutorial--current-projects-and-schedule) – See where the event-day schedule comes from: the teams, the tracks, the agenda and the Google Sheet behind them. (2:22)
 - [Registrations and tickets](Admin-Tutorial--event-registrations) – Find the people who registered for an event, email them their tickets, and export the list. (2:24)
 
 ## Dynamic Forms
