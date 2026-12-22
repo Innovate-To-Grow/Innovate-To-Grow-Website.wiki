@@ -2,13 +2,13 @@
 
 > Learn the three yes-or-no settings of a member, the Primary, Secondary and Other email types, and how to add an address and read a phone number's boxes.
 
-**Section:** Members · **Where:** Members & Authentication → Members → (a member) → Contact Emails / Contact Phones · **Length:** 2:04
+**Section:** Members · **Where:** Members & Authentication → Members → (a member) → Contact Emails / Contact Phones · **Length:** 2:00
 
 ## Watch
 
 [![Member emails and the Account active, Verified and Subscribed boxes – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/member-emails-and-flags-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/member-emails-and-flags.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/member-emails-and-flags.mp4)** (MP4, 4.46 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/member-emails-and-flags.mp4)** (MP4, 4.33 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
