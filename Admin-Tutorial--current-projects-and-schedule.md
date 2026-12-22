@@ -2,13 +2,13 @@
 
 > See where the event-day schedule comes from: the teams, the tracks, the agenda and the Google Sheet behind them.
 
-**Section:** Events & Schedule · **Where:** Events → Current Projects & Schedule · **Length:** 2:24
+**Section:** Events & Schedule · **Where:** Events → Current Projects & Schedule · **Length:** 2:19
 
 ## Watch
 
 [![Current projects and schedule – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/current-projects-and-schedule-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/current-projects-and-schedule.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/current-projects-and-schedule.mp4)** (MP4, 4.94 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/current-projects-and-schedule.mp4)** (MP4, 4.96 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,13 +2,13 @@
 
 > Show visitors a maintenance message while you work on the site, then switch it off again.
 
-**Section:** Site Settings & System Intelligence · **Where:** Site Settings → Site Maintenance Control · **Length:** 1:59
+**Section:** Site Settings & System Intelligence · **Where:** Site Settings → Site Maintenance Control · **Length:** 1:58
 
 ## Watch
 
 [![Turn Maintenance Mode on and off – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/maintenance-mode-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/maintenance-mode.mp4)
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/maintenance-mode.mp4)** (MP4, 2.96 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
+▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/maintenance-mode.mp4)** (MP4, 2.92 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
