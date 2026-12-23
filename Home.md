@@ -29,6 +29,7 @@ To update a page, edit its source Markdown file in the repository.
 
 - [Code scanning](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--code-scanning)
 - [Legacy read-only viewer rollout and recovery](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--legacy-view)
+- [I2G Admin capability matrix](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--mcp-admin-capabilities)
 - [MCP server](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--mcp-server)
 - [Operations runbook (skeleton)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--ops-runbook)
 - [Self-hosted email and SMS send verification](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/wiki/docs--operations--send-verification)
