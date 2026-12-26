@@ -2,15 +2,13 @@
 
 > Change the text of a website page, add and move a block, and save it with the typed confirmation.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → (a page) · **Length:** 2:21
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → (a page) · **Length:** 2:23
 
 ## Watch
 
-[![Edit a page – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/edit-a-page-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/edit-a-page.mp4)
+https://github.com/user-attachments/assets/83e9a1a9-cbc0-4bde-8da3-e4fe91928703
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/edit-a-page.mp4)** (MP4, 4.17 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/edit-a-page.mp4](videos/edit-a-page.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

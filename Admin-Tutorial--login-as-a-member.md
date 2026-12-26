@@ -2,15 +2,13 @@
 
 > Open a regular member's record, use Login as Member to see the website exactly as that person sees it, then sign out and return to the admin.
 
-**Section:** Members · **Where:** Members & Authentication → Members · **Length:** 2:13
+**Section:** Members · **Where:** Members & Authentication → Members · **Length:** 2:15
 
 ## Watch
 
-[![Log in as a member – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/login-as-a-member-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/login-as-a-member.mp4)
+https://github.com/user-attachments/assets/20f15a07-0f33-432a-8c0e-6647cb04e3de
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/login-as-a-member.mp4)** (MP4, 3.85 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/login-as-a-member.mp4](videos/login-as-a-member.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

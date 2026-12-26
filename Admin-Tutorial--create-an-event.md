@@ -2,15 +2,13 @@
 
 > Create a new event with its dates, place, registration switches and ticket types, so people can register on the website.
 
-**Section:** Events & Schedule · **Where:** Events → Events & Registrations → + (Add) · **Length:** 2:42
+**Section:** Events & Schedule · **Where:** Events → Events & Registrations → + (Add) · **Length:** 2:44
 
 ## Watch
 
-[![Create an event – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/create-an-event-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/create-an-event.mp4)
+https://github.com/user-attachments/assets/d209c99c-b026-421e-a9e0-14879fea2740
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/create-an-event.mp4)** (MP4, 4.43 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/create-an-event.mp4](videos/create-an-event.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

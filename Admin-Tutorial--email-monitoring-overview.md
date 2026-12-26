@@ -2,15 +2,13 @@
 
 > A tour of the Email Monitoring page: the health cards, the key figures and charts, the campaign table, the tabs, and why API accepted is not delivered.
 
-**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Email Monitoring · **Length:** 2:33
+**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Email Monitoring · **Length:** 2:35
 
 ## Watch
 
-[![Email Monitoring: what happened to our emails – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-monitoring-overview-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-monitoring-overview.mp4)
+https://github.com/user-attachments/assets/cf255ba0-c662-4c04-9fca-f04c400338fa
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-monitoring-overview.mp4)** (MP4, 6.45 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/email-monitoring-overview.mp4](videos/email-monitoring-overview.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

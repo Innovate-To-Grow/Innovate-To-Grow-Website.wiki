@@ -2,15 +2,13 @@
 
 > See which service sends all site email, send a test through AWS SES, Microsoft Graph and the Gmail API, check that each message arrives, and switch the site to another method, all against a local stand-in for those three services.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Email Sending Method · **Length:** 2:43
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Email Sending Method · **Length:** 2:45
 
 ## Watch
 
-[![Email Sending Method: choose and test the service that sends email – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-sending-method-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-sending-method.mp4)
+https://github.com/user-attachments/assets/dd3cef54-64b5-4fc9-ada0-f942938dfa76
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-sending-method.mp4)** (MP4, 4.25 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/email-sending-method.mp4](videos/email-sending-method.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

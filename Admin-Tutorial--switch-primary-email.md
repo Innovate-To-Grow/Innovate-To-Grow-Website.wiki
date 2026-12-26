@@ -2,15 +2,13 @@
 
 > Make another verified address the member's primary email, read what the switch changes and what it does not, and check the History entry.
 
-**Section:** Members · **Where:** Members & Authentication → Members → (a member) → Switch primary email · **Length:** 1:38
+**Section:** Members · **Where:** Members & Authentication → Members → (a member) → Switch primary email · **Length:** 1:40
 
 ## Watch
 
-[![Switch a member's primary email – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/switch-primary-email-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/switch-primary-email.mp4)
+https://github.com/user-attachments/assets/0b1bbfcf-f570-4269-af97-aaf6350a3cd8
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/switch-primary-email.mp4)** (MP4, 5.12 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/switch-primary-email.mp4](videos/switch-primary-email.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

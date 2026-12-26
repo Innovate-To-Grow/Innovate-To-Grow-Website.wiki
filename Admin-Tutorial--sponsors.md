@@ -2,15 +2,13 @@
 
 > Scan the projects for new sponsors, add a logo and website, hide a sponsor, and add one by hand.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Sponsors · **Length:** 2:43
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Sponsors · **Length:** 2:45
 
 ## Watch
 
-[![Sponsors and the Partners & Sponsors wall – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/sponsors-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/sponsors.mp4)
+https://github.com/user-attachments/assets/e3dfc302-70c3-459f-846b-79bc2fb5f398
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/sponsors.mp4)** (MP4, 5.3 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/sponsors.mp4](videos/sponsors.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

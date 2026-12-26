@@ -2,15 +2,13 @@
 
 > Add a project, import many projects from a CSV file, and publish semesters so visitors can see them.
 
-**Section:** Events & Schedule · **Where:** Projects → Projects / Semesters · **Length:** 2:47
+**Section:** Events & Schedule · **Where:** Projects → Projects / Semesters · **Length:** 2:49
 
 ## Watch
 
-[![Projects and semesters – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/projects-and-semesters-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/projects-and-semesters.mp4)
+https://github.com/user-attachments/assets/a715b8ea-44a7-4e73-8f3e-85a5a6fcb20f
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/projects-and-semesters.mp4)** (MP4, 4.8 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/projects-and-semesters.mp4](videos/projects-and-semesters.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

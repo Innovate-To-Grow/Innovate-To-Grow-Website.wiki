@@ -2,15 +2,13 @@
 
 > Send a verification code to a member's phone from the Phones list, type the code the member reads back to you, and see the number become verified.
 
-**Section:** Members · **Where:** Members & Authentication → Emails & Phones → Phones tab · **Length:** 2:02
+**Section:** Members · **Where:** Members & Authentication → Emails & Phones → Phones tab · **Length:** 2:04
 
 ## Watch
 
-[![Verify a member's phone by SMS code – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/verify-a-phone-by-sms-code-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/verify-a-phone-by-sms-code.mp4)
+https://github.com/user-attachments/assets/0b535919-70b8-43cd-8118-8d1e92ee5b2c
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/verify-a-phone-by-sms-code.mp4)** (MP4, 3.35 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/verify-a-phone-by-sms-code.mp4](videos/verify-a-phone-by-sms-code.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

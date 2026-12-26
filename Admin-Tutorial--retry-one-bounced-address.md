@@ -2,15 +2,13 @@
 
 > Prepare a one-address retry draft from a bounced address whose mailbox was full, check it, send it, look at the result, and learn when a retry is the right answer and when it is not.
 
-**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Bounced addresses → an address → Prepare one-address draft · **Length:** 2:33
+**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Bounced addresses → an address → Prepare one-address draft · **Length:** 2:35
 
 ## Watch
 
-[![Resend to one bounced address – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/retry-one-bounced-address-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/retry-one-bounced-address.mp4)
+https://github.com/user-attachments/assets/6839483f-d289-408b-8a24-fc0f8bdd5faa
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/retry-one-bounced-address.mp4)** (MP4, 7.48 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/retry-one-bounced-address.mp4](videos/retry-one-bounced-address.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

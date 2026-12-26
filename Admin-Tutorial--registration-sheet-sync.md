@@ -2,15 +2,13 @@
 
 > Connect an event's registrations to a Google Sheet, run the first sync and read its result: the status, the history and the rows in the sheet. The sheet is a local stand-in in this demo.
 
-**Section:** Events & Schedule · **Where:** Events → Events & Registrations → Manage sync · **Length:** 3:03
+**Section:** Events & Schedule · **Where:** Events → Events & Registrations → Manage sync · **Length:** 3:05
 
 ## Watch
 
-[![Registration sheet sync – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/registration-sheet-sync-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/registration-sheet-sync.mp4)
+https://github.com/user-attachments/assets/44547430-f2f8-4007-a7f1-a926e3f13ef6
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/registration-sheet-sync.mp4)** (MP4, 6.86 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/registration-sheet-sync.mp4](videos/registration-sheet-sync.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

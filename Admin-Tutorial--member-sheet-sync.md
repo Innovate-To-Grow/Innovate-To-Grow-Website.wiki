@@ -2,15 +2,13 @@
 
 > Set up Member Sheet Sync, copy the member list into a Google Sheet from the Members list, read the site's report and the sheet, and check the Sync Logs. The sheet is a local stand-in in this demo.
 
-**Section:** Members · **Where:** Members & Authentication → Members → Member Sheet Sync / Sync Logs tabs · **Length:** 2:09
+**Section:** Members · **Where:** Members & Authentication → Members → Member Sheet Sync / Sync Logs tabs · **Length:** 2:11
 
 ## Watch
 
-[![Member Sheet Sync settings and logs – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/member-sheet-sync-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/member-sheet-sync.mp4)
+https://github.com/user-attachments/assets/54331eaa-0b64-4382-8821-29091f612c66
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/member-sheet-sync.mp4)** (MP4, 3.96 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/member-sheet-sync.mp4](videos/member-sheet-sync.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

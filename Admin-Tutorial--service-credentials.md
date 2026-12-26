@@ -2,15 +2,13 @@
 
 > See where the admin keeps the logins for outside services, tab by tab, without entering any secret.
 
-**Section:** Site Settings & System Intelligence · **Where:** Site Settings → Service Credentials · **Length:** 2:18
+**Section:** Site Settings & System Intelligence · **Where:** Site Settings → Service Credentials · **Length:** 2:20
 
 ## Watch
 
-[![Tour of Service Credentials – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/service-credentials-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/service-credentials.mp4)
+https://github.com/user-attachments/assets/c235f7fe-d0dc-4700-896b-6f21db7db685
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/service-credentials.mp4)** (MP4, 3.25 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/service-credentials.mp4](videos/service-credentials.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

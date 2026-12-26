@@ -2,15 +2,13 @@
 
 > Use the Email log tab to find a single email by its recipient, read its API status and delivery status, open its page, and filter the log by delivery result.
 
-**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Email log · **Length:** 2:25
+**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Email log · **Length:** 2:27
 
 ## Watch
 
-[![Find one email in the Email log – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-log-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-log.mp4)
+https://github.com/user-attachments/assets/785c0b5c-6c42-43f0-842d-df260e5c0eb3
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-log.mp4)** (MP4, 5.45 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/email-log.mp4](videos/email-log.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

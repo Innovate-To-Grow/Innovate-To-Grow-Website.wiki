@@ -2,15 +2,13 @@
 
 > Review the Bounced addresses list, open one address, mark it undeliverable with a note, and see how a campaign then skips it. The routine to follow after each blast.
 
-**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Bounced addresses · **Length:** 2:17
+**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Bounced addresses · **Length:** 2:19
 
 ## Watch
 
-[![Bounced addresses: review them and mark one undeliverable – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/bounced-addresses-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/bounced-addresses.mp4)
+https://github.com/user-attachments/assets/1bebc775-a01e-4252-901b-743789164b2e
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/bounced-addresses.mp4)** (MP4, 7.43 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/bounced-addresses.mp4](videos/bounced-addresses.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

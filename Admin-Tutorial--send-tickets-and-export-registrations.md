@@ -2,15 +2,13 @@
 
 > Email every registrant their ticket with Send All Tickets, learn the limit that applies to big events, and export the registrations to an Excel file.
 
-**Section:** Events & Schedule · **Where:** Events → Events & Registrations → Registrations → Send All Tickets · **Length:** 2:50
+**Section:** Events & Schedule · **Where:** Events → Events & Registrations → Registrations → Send All Tickets · **Length:** 2:52
 
 ## Watch
 
-[![Send tickets and export registrations – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/send-tickets-and-export-registrations-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/send-tickets-and-export-registrations.mp4)
+https://github.com/user-attachments/assets/b8498718-5369-4130-97cd-c81d13a8820b
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/send-tickets-and-export-registrations.mp4)** (MP4, 5.2 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/send-tickets-and-export-registrations.mp4](videos/send-tickets-and-export-registrations.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

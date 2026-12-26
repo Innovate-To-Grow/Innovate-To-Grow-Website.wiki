@@ -2,15 +2,13 @@
 
 > Add a Dynamic Form block to a website page, pick the form, set how it looks, save, and check where the form is used.
 
-**Section:** Dynamic Forms · **Where:** Content Management System → Page Content → a page → Content Blocks → Dynamic Form · **Length:** 2:00
+**Section:** Dynamic Forms · **Where:** Content Management System → Page Content → a page → Content Blocks → Dynamic Form · **Length:** 2:02
 
 ## Watch
 
-[![Put a form on a page – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/put-a-form-on-a-page-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/put-a-form-on-a-page.mp4)
+https://github.com/user-attachments/assets/52d7c4b6-7a41-4041-8f82-8260f07a59e9
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/put-a-form-on-a-page.mp4)** (MP4, 3.19 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/put-a-form-on-a-page.mp4](videos/put-a-form-on-a-page.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

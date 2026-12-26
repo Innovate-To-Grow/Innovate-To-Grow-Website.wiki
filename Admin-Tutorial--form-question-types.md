@@ -2,15 +2,13 @@
 
 > Pick the right question type for each thing you ask, fill in the settings a question can have, and reorder, copy or delete questions.
 
-**Section:** Dynamic Forms · **Where:** Dynamic Forms → Forms → a form → Questions · **Length:** 2:34
+**Section:** Dynamic Forms · **Where:** Dynamic Forms → Forms → a form → Questions · **Length:** 2:36
 
 ## Watch
 
-[![Choose the right question type in a form – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-question-types-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-question-types.mp4)
+https://github.com/user-attachments/assets/eeb80464-2729-47ba-8199-b37a2eac0714
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-question-types.mp4)** (MP4, 5.82 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/form-question-types.mp4](videos/form-question-types.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

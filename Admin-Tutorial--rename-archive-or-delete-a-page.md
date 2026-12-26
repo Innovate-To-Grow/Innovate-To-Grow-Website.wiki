@@ -2,15 +2,13 @@
 
 > Change the address of a live page and keep the old one working, archive a page, and delete one safely.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → (a page) and Route Redirects · **Length:** 2:54
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → (a page) and Route Redirects · **Length:** 2:56
 
 ## Watch
 
-[![Rename, archive or delete a page without breaking links – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/rename-archive-or-delete-a-page-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/rename-archive-or-delete-a-page.mp4)
+https://github.com/user-attachments/assets/7483ba82-1f2f-4547-a257-69a45c34e893
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/rename-archive-or-delete-a-page.mp4)** (MP4, 5.43 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/rename-archive-or-delete-a-page.mp4](videos/rename-archive-or-delete-a-page.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

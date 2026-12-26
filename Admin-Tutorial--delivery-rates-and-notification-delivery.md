@@ -2,15 +2,13 @@
 
 > See how email and text-message delivery is set up on Notification Delivery, and control how fast the site sends and reads on Delivery Rates.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Delivery Operations → Notification Delivery / Delivery Rates · **Length:** 2:18
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Delivery Operations → Notification Delivery / Delivery Rates · **Length:** 2:20
 
 ## Watch
 
-[![Notification Delivery and Delivery Rates: how email and texts are sent – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/delivery-rates-and-notification-delivery-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/delivery-rates-and-notification-delivery.mp4)
+https://github.com/user-attachments/assets/9ca9bb07-4e27-4a92-a248-4dfed3942e22
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/delivery-rates-and-notification-delivery.mp4)** (MP4, 6.73 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/delivery-rates-and-notification-delivery.mp4](videos/delivery-rates-and-notification-delivery.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

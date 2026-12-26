@@ -2,15 +2,13 @@
 
 > Greet each reader by name and give each one a personal sign-in link, using the tags first name, last name, full name and login link.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → + → Subject and Email Content · **Length:** 2:23
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → + → Subject and Email Content · **Length:** 2:25
 
 ## Watch
 
-[![Personalize an email – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/personalize-an-email-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/personalize-an-email.mp4)
+https://github.com/user-attachments/assets/c72b5add-7f55-49e4-8e83-dbc4d1c62c2c
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/personalize-an-email.mp4)** (MP4, 4.16 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/personalize-an-email.mp4](videos/personalize-an-email.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

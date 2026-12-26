@@ -2,15 +2,13 @@
 
 > Hide the track winners, resize the text, add your own HTML blocks that fill in winners and awards by themselves, and reset the look to the defaults.
 
-**Section:** Events & Schedule · **Where:** Events → Current Projects & Schedule → an event → Winners display · **Length:** 2:40
+**Section:** Events & Schedule · **Where:** Events → Current Projects & Schedule → an event → Winners display · **Length:** 2:42
 
 ## Watch
 
-[![Customize the winners display – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/customize-the-winners-display-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/customize-the-winners-display.mp4)
+https://github.com/user-attachments/assets/4b61582b-719e-4600-b3f3-04ca1c35f3a2
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/customize-the-winners-display.mp4)** (MP4, 7.28 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/customize-the-winners-display.mp4](videos/customize-the-winners-display.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

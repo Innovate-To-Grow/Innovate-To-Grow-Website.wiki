@@ -2,15 +2,13 @@
 
 > Give Admins rights on one form on its Access page, see the safeguard that keeps one manager, then read the form's history in the Audit Log.
 
-**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → a form → Access; Dynamic Forms → Audit Log · **Length:** 2:03
+**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → a form → Access; Dynamic Forms → Audit Log · **Length:** 2:05
 
 ## Watch
 
-[![Choose who sees a form's responses, and read the Audit Log – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-access-and-audit-log-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-access-and-audit-log.mp4)
+https://github.com/user-attachments/assets/e44e8997-2878-42ec-be0d-fb402aba66d7
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-access-and-audit-log.mp4)** (MP4, 3.49 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/form-access-and-audit-log.mp4](videos/form-access-and-audit-log.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

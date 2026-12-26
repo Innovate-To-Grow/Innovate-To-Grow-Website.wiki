@@ -2,15 +2,13 @@
 
 > Export ticked or filtered form responses as an Excel workbook, a CSV file or a ZIP archive with the uploaded files, and find your exports again.
 
-**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → Responses / Exports · **Length:** 2:34
+**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → Responses / Exports · **Length:** 2:36
 
 ## Watch
 
-[![Export form responses in every format – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/export-form-responses-in-every-format-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/export-form-responses-in-every-format.mp4)
+https://github.com/user-attachments/assets/d087e24c-2dc6-458a-b9b2-e3c0034d24a5
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/export-form-responses-in-every-format.mp4)** (MP4, 4.84 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/export-form-responses-in-every-format.mp4](videos/export-form-responses-in-every-format.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > Find out what happened to the email of one person, and cancel the personal sign-in links that campaign emails carry.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → Email Log / Login Links tabs · **Length:** 2:36
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → Email Log / Login Links tabs · **Length:** 2:38
 
 ## Watch
 
-[![Email Log and Login Links – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-log-and-login-links-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-log-and-login-links.mp4)
+https://github.com/user-attachments/assets/5d26eff6-54f8-4e90-a681-214c71248eda
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/email-log-and-login-links.mp4)** (MP4, 5.32 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/email-log-and-login-links.mp4](videos/email-log-and-login-links.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

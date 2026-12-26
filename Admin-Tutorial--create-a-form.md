@@ -2,15 +2,13 @@
 
 > Build a new form for the website: give it a title, add questions from the palette, choose its settings and save it as a draft.
 
-**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → Forms → + (Add) · **Length:** 2:43
+**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → Forms → + (Add) · **Length:** 2:45
 
 ## Watch
 
-[![Create a form – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/create-a-form-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/create-a-form.mp4)
+https://github.com/user-attachments/assets/2cd9718e-9798-49b4-b527-f4b25f287bae
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/create-a-form.mp4)** (MP4, 4.64 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/create-a-form.mp4](videos/create-a-form.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > Read the Request Limits page and raise one limit safely when visitors are being refused.
 
-**Section:** Site Settings & System Intelligence · **Where:** Site Settings → Request Limits · **Length:** 2:20
+**Section:** Site Settings & System Intelligence · **Where:** Site Settings → Request Limits · **Length:** 2:22
 
 ## Watch
 
-[![Change a request limit – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/request-limits-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/request-limits.mp4)
+https://github.com/user-attachments/assets/190fe71a-e891-4774-ae57-e4d4e37d69ea
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/request-limits.mp4)** (MP4, 6.98 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/request-limits.mp4](videos/request-limits.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

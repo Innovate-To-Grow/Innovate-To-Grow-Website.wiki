@@ -2,15 +2,13 @@
 
 > Sign in to the I2G Admin with a password or with an emailed code, and sign out again.
 
-**Section:** Getting started · **Where:** Admin address → Sign-in page; bottom-left name → Log out · **Length:** 2:06
+**Section:** Getting started · **Where:** Admin address → Sign-in page; bottom-left name → Log out · **Length:** 2:08
 
 ## Watch
 
-[![Sign in to the admin – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/sign-in-to-the-admin-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/sign-in-to-the-admin.mp4)
+https://github.com/user-attachments/assets/f67cfb75-e8e4-4ef1-aaed-20fceba03e1b
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/sign-in-to-the-admin.mp4)** (MP4, 2.25 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/sign-in-to-the-admin.mp4](videos/sign-in-to-the-admin.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

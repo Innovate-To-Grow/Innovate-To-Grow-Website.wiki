@@ -2,15 +2,13 @@
 
 > Upload an image to the Assets tab, give it a clear name, find it again, and use it in a page.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Assets → + (Add) · **Length:** 2:14
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Assets → + (Add) · **Length:** 2:16
 
 ## Watch
 
-[![Upload and use images and files – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/upload-and-use-assets-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/upload-and-use-assets.mp4)
+https://github.com/user-attachments/assets/dc31c8c3-0a20-4735-a225-a2ff0588663c
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/upload-and-use-assets.mp4)** (MP4, 3.76 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/upload-and-use-assets.mp4](videos/upload-and-use-assets.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

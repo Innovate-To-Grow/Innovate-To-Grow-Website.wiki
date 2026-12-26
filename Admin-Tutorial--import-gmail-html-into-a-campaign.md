@@ -2,15 +2,13 @@
 
 > Pull the HTML of a message from the Gmail Sent folder into a draft campaign, and check the result with Preview Email before you send anything.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → a draft → Import Gmail HTML · **Length:** 2:56
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → a draft → Import Gmail HTML · **Length:** 2:58
 
 ## Watch
 
-[![Import an email designed in Gmail into a campaign – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/import-gmail-html-into-a-campaign-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/import-gmail-html-into-a-campaign.mp4)
+https://github.com/user-attachments/assets/4f95b66a-58db-4a1d-a973-9afb1af45c8a
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/import-gmail-html-into-a-campaign.mp4)** (MP4, 7.26 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/import-gmail-html-into-a-campaign.mp4](videos/import-gmail-html-into-a-campaign.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

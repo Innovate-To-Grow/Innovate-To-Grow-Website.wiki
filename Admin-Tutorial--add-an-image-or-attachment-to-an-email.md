@@ -2,15 +2,13 @@
 
 > Show a picture in an email by uploading it under Assets and using its Public URL, and share a file such as a PDF as a link, because emails cannot carry attachments.
 
-**Section:** Campaigns & Email · **Where:** Page Content → Assets; Broadcast Delivery → Broadcast Campaigns → a draft → Email Content · **Length:** 2:13
+**Section:** Campaigns & Email · **Where:** Page Content → Assets; Broadcast Delivery → Broadcast Campaigns → a draft → Email Content · **Length:** 2:15
 
 ## Watch
 
-[![Add an image or attachment to an email – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-an-image-or-attachment-to-an-email-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-an-image-or-attachment-to-an-email.mp4)
+https://github.com/user-attachments/assets/142e0c6d-f209-4f6c-8ce7-bff97524497f
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-an-image-or-attachment-to-an-email.mp4)** (MP4, 4.05 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/add-an-image-or-attachment-to-an-email.mp4](videos/add-an-image-or-attachment-to-an-email.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

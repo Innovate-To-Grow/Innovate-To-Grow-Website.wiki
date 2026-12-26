@@ -2,15 +2,13 @@
 
 > Read the live check-in summary, look people up, undo a check-in made by mistake, download who has checked in, and close a check-in point.
 
-**Section:** Events & Schedule · **Where:** Events → Events & Registrations → Check-ins → (check-in point) · **Length:** 2:25
+**Section:** Events & Schedule · **Where:** Events → Events & Registrations → Check-ins → (check-in point) · **Length:** 2:27
 
 ## Watch
 
-[![Check-in summary, undo and export – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/check-in-summary-undo-and-export-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/check-in-summary-undo-and-export.mp4)
+https://github.com/user-attachments/assets/d382e21c-a249-475c-b0cd-495ae21c57d8
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/check-in-summary-undo-and-export.mp4)** (MP4, 5.66 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/check-in-summary-undo-and-export.mp4](videos/check-in-summary-undo-and-export.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > Search and filter the Pages list, copy a page as a draft, and save chosen pages to a JSON file.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Pages tab · **Length:** 2:47
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Pages tab · **Length:** 2:49
 
 ## Watch
 
-[![Find, duplicate and export pages – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/find-duplicate-and-export-pages-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/find-duplicate-and-export-pages.mp4)
+https://github.com/user-attachments/assets/d104f952-ed59-4764-802f-fc8eed293ee5
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/find-duplicate-and-export-pages.mp4)** (MP4, 5.55 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/find-duplicate-and-export-pages.mp4](videos/find-duplicate-and-export-pages.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

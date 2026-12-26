@@ -2,15 +2,13 @@
 
 > Turn a member into an Admin and take it back, upload and remove a profile photo, and set a new password from the member page.
 
-**Section:** Members · **Where:** Members & Authentication → Members → (a member) · **Length:** 2:45
+**Section:** Members · **Where:** Members & Authentication → Members → (a member) · **Length:** 2:47
 
 ## Watch
 
-[![Make a member an Admin, set a photo and a password – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/admin-access-password-and-photo-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/admin-access-password-and-photo.mp4)
+https://github.com/user-attachments/assets/d3b0d2dc-a9f3-4f76-b8c3-413719544a1e
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/admin-access-password-and-photo.mp4)** (MP4, 6.14 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/admin-access-password-and-photo.mp4](videos/admin-access-password-and-photo.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

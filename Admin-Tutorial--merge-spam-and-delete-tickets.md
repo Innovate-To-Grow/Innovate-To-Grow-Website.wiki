@@ -2,15 +2,13 @@
 
 > Clean up the Helpdesk queue: merge duplicate tickets into the oldest, mark an advertising message as spam, and delete a test ticket, each behind a typed confirmation word.
 
-**Section:** Helpdesk · **Where:** Helpdesk → Queue · **Length:** 2:35
+**Section:** Helpdesk · **Where:** Helpdesk → Queue · **Length:** 2:37
 
 ## Watch
 
-[![Helpdesk: merge duplicates, mark spam and delete tickets – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/merge-spam-and-delete-tickets-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/merge-spam-and-delete-tickets.mp4)
+https://github.com/user-attachments/assets/cbfd2b1e-af59-438a-8647-074d51774421
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/merge-spam-and-delete-tickets.mp4)** (MP4, 6.25 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/merge-spam-and-delete-tickets.mp4](videos/merge-spam-and-delete-tickets.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

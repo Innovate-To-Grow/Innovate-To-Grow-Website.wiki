@@ -2,15 +2,13 @@
 
 > Change your own Admin password from the account menu, see the rules the page enforces, and sign in again with the new password.
 
-**Section:** Getting started · **Where:** Bottom-left name → Change password · **Length:** 2:46
+**Section:** Getting started · **Where:** Bottom-left name → Change password · **Length:** 2:48
 
 ## Watch
 
-[![Change your password – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/change-your-password-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/change-your-password.mp4)
+https://github.com/user-attachments/assets/53bc91a2-986b-4a33-bfad-7ac030a28e8e
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/change-your-password.mp4)** (MP4, 4.02 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/change-your-password.mp4](videos/change-your-password.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

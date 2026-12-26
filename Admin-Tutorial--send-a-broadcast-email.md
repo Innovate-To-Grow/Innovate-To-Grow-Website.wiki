@@ -2,15 +2,13 @@
 
 > Write an email campaign, check who will receive it, preview it, send it and follow the progress.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → + (Add) · **Length:** 3:31
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → + (Add) · **Length:** 3:33
 
 ## Watch
 
-[![Send a broadcast email – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/send-a-broadcast-email-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/send-a-broadcast-email.mp4)
+https://github.com/user-attachments/assets/75064b78-b712-4df4-8840-a5ec92e9c4a4
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/send-a-broadcast-email.mp4)** (MP4, 6.77 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/send-a-broadcast-email.mp4](videos/send-a-broadcast-email.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > Choose the audience types for ticket holders, checked-in guests, no-shows, staff and hand-picked members, use the Manual Emails box, and check each list with Preview Recipients.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → + (Add) → Audience type · **Length:** 3:00
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → + (Add) → Audience type · **Length:** 3:02
 
 ## Watch
 
-[![Choose event, staff and hand-picked audiences – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-event-and-staff-audiences-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-event-and-staff-audiences.mp4)
+https://github.com/user-attachments/assets/e9af54aa-93f3-49af-a1da-c660d130b9c9
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-event-and-staff-audiences.mp4)** (MP4, 7.94 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/choose-event-and-staff-audiences.mp4](videos/choose-event-and-staff-audiences.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

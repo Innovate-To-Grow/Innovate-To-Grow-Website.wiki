@@ -2,15 +2,13 @@
 
 > Duplicate a form, save its questions as a design file, create a form from a design file, bring back an archived form and delete a copy you no longer need.
 
-**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → Forms · **Length:** 2:32
+**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → Forms · **Length:** 2:34
 
 ## Watch
 
-[![Copy a form: duplicate it, export its design and import it again – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/duplicate-export-and-import-a-form-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/duplicate-export-and-import-a-form.mp4)
+https://github.com/user-attachments/assets/5ebf1a98-f6c5-4c60-8333-6482ab286168
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/duplicate-export-and-import-a-form.mp4)** (MP4, 5.04 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/duplicate-export-and-import-a-form.mp4](videos/duplicate-export-and-import-a-form.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

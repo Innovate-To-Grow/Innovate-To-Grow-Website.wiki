@@ -2,15 +2,13 @@
 
 > Install a renewed Microsoft Graph certificate, download its public file, run the access check and read its evidence, check the granted permissions, roll back, and see the emergency removal, all against a local stand-in for Microsoft.
 
-**Section:** Site Settings & System Intelligence · **Where:** Site Settings → Service Credentials → Microsoft Graph · **Length:** 3:01
+**Section:** Site Settings & System Intelligence · **Where:** Site Settings → Service Credentials → Microsoft Graph · **Length:** 3:03
 
 ## Watch
 
-[![Microsoft Graph: renew the certificate and run the access checks – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/graph-certificate-and-access-checks-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/graph-certificate-and-access-checks.mp4)
+https://github.com/user-attachments/assets/6e75bf6f-df28-4e58-aeff-cf1ae6867f90
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/graph-certificate-and-access-checks.mp4)** (MP4, 8.77 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/graph-certificate-and-access-checks.mp4](videos/graph-certificate-and-access-checks.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

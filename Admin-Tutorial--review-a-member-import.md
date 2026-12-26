@@ -2,15 +2,13 @@
 
 > Read the review page of an import, decide the rows that need a decision, confirm, and find the import again in the history.
 
-**Section:** Members · **Where:** Members & Authentication → Members → Import Excel → Review; Members → Member Imports tab · **Length:** 2:47
+**Section:** Members · **Where:** Members & Authentication → Members → Import Excel → Review; Members → Member Imports tab · **Length:** 2:49
 
 ## Watch
 
-[![Review a member import before it is applied – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/review-a-member-import-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/review-a-member-import.mp4)
+https://github.com/user-attachments/assets/f2326e96-1ab7-4484-b345-87a231c13c61
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/review-a-member-import.mp4)** (MP4, 7.42 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/review-a-member-import.mp4](videos/review-a-member-import.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > Preview a text-message campaign, confirm it by name, watch the progress page, and read the results on the campaign and in the SMS Log.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → Broadcast SMS tab · **Length:** 3:07
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → Broadcast SMS tab · **Length:** 3:09
 
 ## Watch
 
-[![Send an SMS campaign end to end: preview, confirm, watch and read the results – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/send-an-sms-campaign-end-to-end-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/send-an-sms-campaign-end-to-end.mp4)
+https://github.com/user-attachments/assets/228846c7-4044-491a-8af5-bbf17a873633
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/send-an-sms-campaign-end-to-end.mp4)** (MP4, 5.81 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/send-an-sms-campaign-end-to-end.mp4](videos/send-an-sms-campaign-end-to-end.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

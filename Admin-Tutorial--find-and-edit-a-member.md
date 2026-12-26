@@ -2,15 +2,13 @@
 
 > Search the Members list, narrow it with Filters, open a member, change a detail, and read the History of the change.
 
-**Section:** Members · **Where:** Members & Authentication → Members · **Length:** 1:44
+**Section:** Members · **Where:** Members & Authentication → Members · **Length:** 1:46
 
 ## Watch
 
-[![Find and edit a member – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/find-and-edit-a-member-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/find-and-edit-a-member.mp4)
+https://github.com/user-attachments/assets/409ef791-f376-4013-96f9-f0281c65260e
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/find-and-edit-a-member.mp4)** (MP4, 3.37 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/find-and-edit-a-member.mp4](videos/find-and-edit-a-member.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

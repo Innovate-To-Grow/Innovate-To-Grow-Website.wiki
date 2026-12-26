@@ -2,15 +2,13 @@
 
 > Tour the four Helpdesk Settings tabs: Categories, SLA Targets, Response Templates and Settings, including the intake card (Pause and Resume) and the switches such as shadow mode.
 
-**Section:** Helpdesk · **Where:** Helpdesk → Settings · **Length:** 2:12
+**Section:** Helpdesk · **Where:** Helpdesk → Settings · **Length:** 2:14
 
 ## Watch
 
-[![Helpdesk settings: categories, response times, templates and switches – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/helpdesk-settings-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/helpdesk-settings.mp4)
+https://github.com/user-attachments/assets/f74eaaf1-b673-422a-8d26-a372b47aa112
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/helpdesk-settings.mp4)** (MP4, 4.38 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/helpdesk-settings.mp4](videos/helpdesk-settings.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

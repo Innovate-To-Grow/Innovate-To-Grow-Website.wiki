@@ -2,15 +2,13 @@
 
 > Create a redirect that sends visitors from one address of the website to another page, then switch it on.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Route Redirects · **Length:** 2:11
+**Section:** CMS & Website Content · **Where:** Content Management System → Route Redirects · **Length:** 2:13
 
 ## Watch
 
-[![Short links and redirects – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/route-redirects-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/route-redirects.mp4)
+https://github.com/user-attachments/assets/f5950fa4-ca35-46c1-a464-7d6c62ad96c0
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/route-redirects.mp4)** (MP4, 3.07 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/route-redirects.mp4](videos/route-redirects.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

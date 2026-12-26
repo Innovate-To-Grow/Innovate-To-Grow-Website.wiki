@@ -2,15 +2,13 @@
 
 > Follow a form through its life: publish it so visitors can answer, schedule it to open later, close it, reopen it and archive it.
 
-**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → a form → Publish / Schedule / Close / Reopen / Archive · **Length:** 2:13
+**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → a form → Publish / Schedule / Close / Reopen / Archive · **Length:** 2:15
 
 ## Watch
 
-[![Publish, schedule, close and archive a form – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/publish-a-form-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/publish-a-form.mp4)
+https://github.com/user-attachments/assets/b9759b0e-9024-4b79-9137-a0acf541ae4f
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/publish-a-form.mp4)** (MP4, 3.79 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/publish-a-form.mp4](videos/publish-a-form.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

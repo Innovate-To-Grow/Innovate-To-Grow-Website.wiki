@@ -2,15 +2,13 @@
 
 > Start next year's event from this year's: load the earlier event, change only what is different, and save.
 
-**Section:** Events & Schedule · **Where:** Events → Events & Registrations → + (Add) → Copy from existing Event · **Length:** 2:24
+**Section:** Events & Schedule · **Where:** Events → Events & Registrations → + (Add) → Copy from existing Event · **Length:** 2:26
 
 ## Watch
 
-[![Create an event by copying an earlier one – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/copy-an-earlier-event-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/copy-an-earlier-event.mp4)
+https://github.com/user-attachments/assets/d1a1a5b3-ccab-4da5-9d3d-8a9a244b0972
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/copy-an-earlier-event.mp4)** (MP4, 4.93 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/copy-an-earlier-event.mp4](videos/copy-an-earlier-event.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > Open a sent campaign's Delivery monitoring page to see how many emails were accepted, which ones bounced or have an unknown result, and why, and find the same page from the Overview.
 
-**Section:** Email Monitoring · **Where:** Broadcast Delivery → Broadcast Campaigns → a sent campaign → Delivery monitoring · **Length:** 3:03
+**Section:** Email Monitoring · **Where:** Broadcast Delivery → Broadcast Campaigns → a sent campaign → Delivery monitoring · **Length:** 3:05
 
 ## Watch
 
-[![Follow one campaign's delivery: the Delivery monitoring page – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/campaign-delivery-monitoring-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/campaign-delivery-monitoring.mp4)
+https://github.com/user-attachments/assets/f162e57e-d9e4-4da1-9965-340803a8e2ed
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/campaign-delivery-monitoring.mp4)** (MP4, 7.37 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/campaign-delivery-monitoring.mp4](videos/campaign-delivery-monitoring.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

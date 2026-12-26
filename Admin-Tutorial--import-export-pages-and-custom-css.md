@@ -2,15 +2,13 @@
 
 > Save pages to a JSON file and load them back with a preview, then edit the site's custom CSS and restore an earlier version.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Pages (Export JSON, Import JSON) and Home Page → Site Settings (Custom CSS) · **Length:** 2:48
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Pages (Export JSON, Import JSON) and Home Page → Site Settings (Custom CSS) · **Length:** 2:50
 
 ## Watch
 
-[![Import and export pages, and edit custom CSS – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/import-export-pages-and-custom-css-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/import-export-pages-and-custom-css.mp4)
+https://github.com/user-attachments/assets/270f9a0d-ad71-4b13-a700-1baf5d061e99
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/import-export-pages-and-custom-css.mp4)** (MP4, 4.71 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/import-export-pages-and-custom-css.mp4](videos/import-export-pages-and-custom-css.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

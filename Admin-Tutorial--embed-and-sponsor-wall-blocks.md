@@ -2,15 +2,13 @@
 
 > Add an Embed (iframe) block that only accepts an allowed host, an Embed CMS Widget block chosen by its slug, and a Customized Sponsor Wall block with picked years and sponsors.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → a page → Content Blocks → Add Block · **Length:** 2:08
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → a page → Content Blocks → Add Block · **Length:** 2:10
 
 ## Watch
 
-[![Show a frame, a widget and a custom sponsor wall on a page – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/embed-and-sponsor-wall-blocks-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/embed-and-sponsor-wall-blocks.mp4)
+https://github.com/user-attachments/assets/fd83729d-9b9f-4138-a8b7-2c6dc0c7827c
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/embed-and-sponsor-wall-blocks.mp4)** (MP4, 4.08 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/embed-and-sponsor-wall-blocks.mp4](videos/embed-and-sponsor-wall-blocks.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

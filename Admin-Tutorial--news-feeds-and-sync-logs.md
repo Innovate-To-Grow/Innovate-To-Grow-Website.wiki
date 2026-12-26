@@ -2,15 +2,13 @@
 
 > Collect the latest stories from your feed sources, fix a source that fails, and read, open and delete the sync logs.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → News Management → Feed Sources / Sync Logs · **Length:** 2:23
+**Section:** CMS & Website Content · **Where:** Content Management System → News Management → Feed Sources / Sync Logs · **Length:** 2:25
 
 ## Watch
 
-[![Sync news feeds and read the sync logs – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/news-feeds-and-sync-logs-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/news-feeds-and-sync-logs.mp4)
+https://github.com/user-attachments/assets/acd62b40-2ffa-47a8-9c26-4d91b6171f3c
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/news-feeds-and-sync-logs.mp4)** (MP4, 4.43 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/news-feeds-and-sync-logs.mp4](videos/news-feeds-and-sync-logs.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

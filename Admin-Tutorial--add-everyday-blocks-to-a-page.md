@@ -2,15 +2,13 @@
 
 > Build a draft page from five everyday blocks, then name, fold, move and remove blocks, and save.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → a page → Content Blocks → Add Block · **Length:** 2:47
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → a page → Content Blocks → Add Block · **Length:** 2:49
 
 ## Watch
 
-[![Add everyday blocks to a page: FAQ, buttons, image and text, links, contact info – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-everyday-blocks-to-a-page-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-everyday-blocks-to-a-page.mp4)
+https://github.com/user-attachments/assets/43533d13-4923-4c07-9e11-e7c3b637d558
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-everyday-blocks-to-a-page.mp4)** (MP4, 4.82 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/add-everyday-blocks-to-a-page.mp4](videos/add-everyday-blocks-to-a-page.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

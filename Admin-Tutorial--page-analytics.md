@@ -2,15 +2,13 @@
 
 > Read the summary cards, charts and top lists of page views, then look at single views by day and by search.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Analytics · **Length:** 2:20
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Analytics · **Length:** 2:22
 
 ## Watch
 
-[![Read the page analytics – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/page-analytics-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/page-analytics.mp4)
+https://github.com/user-attachments/assets/b6ed9644-7cd5-4030-962d-f6a14eae6e9d
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/page-analytics.mp4)** (MP4, 5.32 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/page-analytics.mp4](videos/page-analytics.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

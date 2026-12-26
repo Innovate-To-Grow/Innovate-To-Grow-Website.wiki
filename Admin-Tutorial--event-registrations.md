@@ -2,15 +2,13 @@
 
 > Find the people who registered for an event, email them their tickets, and export the list.
 
-**Section:** Events & Schedule · **Where:** Events → Events & Registrations → Registrations · **Length:** 2:24
+**Section:** Events & Schedule · **Where:** Events → Events & Registrations → Registrations · **Length:** 2:26
 
 ## Watch
 
-[![Registrations and tickets – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/event-registrations-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/event-registrations.mp4)
+https://github.com/user-attachments/assets/b46bb63a-bb09-401e-a1e8-53425d1c4a06
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/event-registrations.mp4)** (MP4, 5.7 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/event-registrations.mp4](videos/event-registrations.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > Switch on the Amazon connection, then read the Amazon SES tab of Email Monitoring: key figures, the daily chart, the error types and the suppression list, shown here with sample data from a local stand-in for Amazon.
 
-**Section:** Email Monitoring · **Where:** Site Settings → Service Credentials → AWS Credentials, then Broadcast Delivery → Delivery Operations → Amazon SES · **Length:** 3:14
+**Section:** Email Monitoring · **Where:** Site Settings → Service Credentials → AWS Credentials, then Broadcast Delivery → Delivery Operations → Amazon SES · **Length:** 3:16
 
 ## Watch
 
-[![Amazon SES: Amazon's own delivery figures – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/amazon-ses-dashboard-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/amazon-ses-dashboard.mp4)
+https://github.com/user-attachments/assets/f8f59d6b-b980-4de8-9b8d-4fee8b5a0428
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/amazon-ses-dashboard.mp4)** (MP4, 7.08 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/amazon-ses-dashboard.mp4](videos/amazon-ses-dashboard.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

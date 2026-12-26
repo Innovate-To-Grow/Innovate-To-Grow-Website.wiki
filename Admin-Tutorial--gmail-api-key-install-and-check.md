@@ -2,15 +2,13 @@
 
 > Install a renewed Google service-account key for the Gmail API, see Google refuse a wrong key, run the access check and read its evidence, and see the emergency removal, all against a local stand-in for Google.
 
-**Section:** Site Settings & System Intelligence · **Where:** Site Settings → Service Credentials → Gmail API · **Length:** 3:13
+**Section:** Site Settings & System Intelligence · **Where:** Site Settings → Service Credentials → Gmail API · **Length:** 3:15
 
 ## Watch
 
-[![Gmail API: install a renewed key, run the access check, and remove the key in an emergency – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/gmail-api-key-install-and-check-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/gmail-api-key-install-and-check.mp4)
+https://github.com/user-attachments/assets/82821aac-c649-446a-8dd2-bf07ae28ec23
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/gmail-api-key-install-and-check.mp4)** (MP4, 7.11 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/gmail-api-key-install-and-check.mp4](videos/gmail-api-key-install-and-check.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > Find a ticket by its number, set its priority, resolve it with a resolution code on its page or in bulk, then close tickets, reopen one, and mark tickets read or unread.
 
-**Section:** Helpdesk · **Where:** Helpdesk → Queue · **Length:** 3:03
+**Section:** Helpdesk · **Where:** Helpdesk → Queue · **Length:** 3:05
 
 ## Watch
 
-[![Helpdesk: resolve, close and reopen tickets – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/resolve-close-and-reopen-tickets-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/resolve-close-and-reopen-tickets.mp4)
+https://github.com/user-attachments/assets/20595276-8a06-4b0f-b8b5-f7d659d92004
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/resolve-close-and-reopen-tickets.mp4)** (MP4, 7.76 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/resolve-close-and-reopen-tickets.mp4](videos/resolve-close-and-reopen-tickets.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

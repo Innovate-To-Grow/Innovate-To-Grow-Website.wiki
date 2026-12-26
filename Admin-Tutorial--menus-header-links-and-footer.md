@@ -2,15 +2,13 @@
 
 > Add an item to the main menu, change the header links, and edit a button in the footer.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Menus / Header Links / Footer · **Length:** 2:28
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Menus / Header Links / Footer · **Length:** 2:30
 
 ## Watch
 
-[![Menus, header links and footer – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/menus-header-links-and-footer-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/menus-header-links-and-footer.mp4)
+https://github.com/user-attachments/assets/173657cd-8ef5-48e1-8458-c0176d7b2193
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/menus-header-links-and-footer.mp4)** (MP4, 4.37 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/menus-header-links-and-footer.mp4](videos/menus-header-links-and-footer.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > When the mail server asks the site to slow down, sending is paused. See the pause on Delivery Operations and Delivery Rates, then use Reset Smart rate and Resume sending.
 
-**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Delivery Rates → Email · SMTP → Advanced: provider limits · **Length:** 1:51
+**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Delivery Rates → Email · SMTP → Advanced: provider limits · **Length:** 1:53
 
 ## Watch
 
-[![Resume sending after a pause – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/resume-sending-after-a-pause-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/resume-sending-after-a-pause.mp4)
+https://github.com/user-attachments/assets/08efa0e1-60f2-4b67-b9dd-b87716443de7
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/resume-sending-after-a-pause.mp4)** (MP4, 4.81 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/resume-sending-after-a-pause.mp4](videos/resume-sending-after-a-pause.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

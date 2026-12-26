@@ -2,15 +2,13 @@
 
 > See where the website's news comes from: the articles, the feed sources that supply them, and the sync logs. Add a feed source and learn to read a log.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → News Management → Articles / Feed Sources / Sync Logs · **Length:** 2:27
+**Section:** CMS & Website Content · **Where:** Content Management System → News Management → Articles / Feed Sources / Sync Logs · **Length:** 2:29
 
 ## Watch
 
-[![News articles, feeds and sync logs – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/news-articles-and-feeds-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/news-articles-and-feeds.mp4)
+https://github.com/user-attachments/assets/c18a403d-93a4-4e85-841c-b9c6b0dd7b38
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/news-articles-and-feeds.mp4)** (MP4, 3.55 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/news-articles-and-feeds.mp4](videos/news-articles-and-feeds.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

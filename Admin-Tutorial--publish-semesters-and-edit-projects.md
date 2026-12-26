@@ -2,15 +2,13 @@
 
 > Add a semester with its projects, complete and remove a project, then publish or unpublish semesters so visitors see only what is ready.
 
-**Section:** Events & Schedule · **Where:** Projects → Projects → Semesters · **Length:** 2:40
+**Section:** Events & Schedule · **Where:** Projects → Projects → Semesters · **Length:** 2:42
 
 ## Watch
 
-[![Publish a semester and edit its projects – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/publish-semesters-and-edit-projects-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/publish-semesters-and-edit-projects.mp4)
+https://github.com/user-attachments/assets/f2399451-9640-4ba7-a627-dbbbda238f1e
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/publish-semesters-and-edit-projects.mp4)** (MP4, 4.72 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/publish-semesters-and-edit-projects.mp4](videos/publish-semesters-and-edit-projects.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

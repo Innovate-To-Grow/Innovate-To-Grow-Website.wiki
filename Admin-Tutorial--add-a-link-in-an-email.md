@@ -2,11 +2,11 @@
 
 > Put links in an email: a plain web address, a link on words, a personal sign-in link, and the unsubscribe link.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → a draft → Email Content · **Length:** 2:51
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → a draft → Email Content · **Length:** 2:53
 
 ## Watch
 
-https://github.com/user-attachments/assets/ff7fab39-ffd5-4e68-8e9e-614c674af134
+https://github.com/user-attachments/assets/53db70e4-790e-4ffa-bd8c-44b804bb7279
 
 English narration and captions.
 

@@ -2,15 +2,13 @@
 
 > Download every member as an Excel file, see which columns it holds, and learn why the file needs careful handling.
 
-**Section:** Members · **Where:** Members & Authentication → Members → Export Excel · **Length:** 1:26
+**Section:** Members · **Where:** Members & Authentication → Members → Export Excel · **Length:** 1:28
 
 ## Watch
 
-[![Export the members to Excel – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/export-members-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/export-members.mp4)
+https://github.com/user-attachments/assets/f476a0cf-3d79-4df5-abf0-01d95d800e46
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/export-members.mp4)** (MP4, 4.28 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/export-members.mp4](videos/export-members.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

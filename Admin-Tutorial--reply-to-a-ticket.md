@@ -2,15 +2,13 @@
 
 > Answer a requester from their ticket: insert a response template, send the reply, watch the background worker deliver it, and read the message that arrives, all against a local stand-in for Microsoft Graph.
 
-**Section:** Helpdesk · **Where:** Helpdesk → Queue → (open a ticket) → Reply to the requester · **Length:** 2:19
+**Section:** Helpdesk · **Where:** Helpdesk → Queue → (open a ticket) → Reply to the requester · **Length:** 2:21
 
 ## Watch
 
-[![Helpdesk: reply to a requester from the ticket page – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/reply-to-a-ticket-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/reply-to-a-ticket.mp4)
+https://github.com/user-attachments/assets/31f786f4-255c-4de7-a46e-3046db24bdb0
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/reply-to-a-ticket.mp4)** (MP4, 4.8 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/reply-to-a-ticket.mp4](videos/reply-to-a-ticket.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

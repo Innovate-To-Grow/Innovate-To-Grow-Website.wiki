@@ -2,15 +2,13 @@
 
 > Choose which published page visitors see at the main address of the site, and find the design tokens that set its colors, fonts and sizes.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Home Page · **Length:** 2:08
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Home Page · **Length:** 2:10
 
 ## Watch
 
-[![Choose the home page and see the design settings – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/home-page-settings-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/home-page-settings.mp4)
+https://github.com/user-attachments/assets/b5df49d8-31b0-4825-98b8-ec7b8f8d8e51
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/home-page-settings.mp4)** (MP4, 3.45 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/home-page-settings.mp4](videos/home-page-settings.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > Change several addresses or numbers at once from the Emails and Phones lists, and tidy every phone number into one format with Normalize Phones.
 
-**Section:** Members · **Where:** Members & Authentication → Emails & Phones → Emails / Phones · **Length:** 3:19
+**Section:** Members · **Where:** Members & Authentication → Emails & Phones → Emails / Phones · **Length:** 3:21
 
 ## Watch
 
-[![Clean up emails and phone numbers in bulk – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/clean-up-emails-and-phones-in-bulk-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/clean-up-emails-and-phones-in-bulk.mp4)
+https://github.com/user-attachments/assets/14e9e98c-d324-416a-bef8-fedc6824a058
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/clean-up-emails-and-phones-in-bulk.mp4)** (MP4, 8.89 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/clean-up-emails-and-phones-in-bulk.mp4](videos/clean-up-emails-and-phones-in-bulk.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

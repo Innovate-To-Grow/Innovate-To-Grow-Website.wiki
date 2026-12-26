@@ -2,15 +2,13 @@
 
 > Connect the site's AI assistant to a provider and model, switch it on, ask it a question, and read the answer and its record in the logs.
 
-**Section:** Site Settings & System Intelligence · **Where:** System Intelligence → AI Providers, Assistant Settings, Usage & Logs · **Length:** 3:23
+**Section:** Site Settings & System Intelligence · **Where:** System Intelligence → AI Providers, Assistant Settings, Usage & Logs · **Length:** 3:25
 
 ## Watch
 
-[![Set up and try System Intelligence – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/system-intelligence-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/system-intelligence.mp4)
+https://github.com/user-attachments/assets/57a4170a-98ff-47b8-9f1d-3d34fe980224
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/system-intelligence.mp4)** (MP4, 6.67 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/system-intelligence.mp4](videos/system-intelligence.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

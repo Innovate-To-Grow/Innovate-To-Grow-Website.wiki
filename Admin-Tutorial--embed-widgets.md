@@ -2,15 +2,13 @@
 
 > Create an embed widget that another website can show, then allow a new host for embedded content.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Embed Widgets / Embed Allowed Hosts · **Length:** 2:25
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → Embed Widgets / Embed Allowed Hosts · **Length:** 2:27
 
 ## Watch
 
-[![Embed widgets and allowed hosts – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/embed-widgets-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/embed-widgets.mp4)
+https://github.com/user-attachments/assets/8b77c496-0b4b-42d0-a618-880949dedbb1
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/embed-widgets.mp4)** (MP4, 4.49 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/embed-widgets.mp4](videos/embed-widgets.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

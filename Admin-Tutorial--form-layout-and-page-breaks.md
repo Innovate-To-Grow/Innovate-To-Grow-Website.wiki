@@ -2,15 +2,13 @@
 
 > Split a long form into sections and pages with layout items: Section, Page break, Heading, Description and Divider.
 
-**Section:** Dynamic Forms · **Where:** Dynamic Forms → Forms → a form → Questions · **Length:** 2:01
+**Section:** Dynamic Forms · **Where:** Dynamic Forms → Forms → a form → Questions · **Length:** 2:03
 
 ## Watch
 
-[![Shape a form with sections, page breaks, headings and dividers – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-layout-and-page-breaks-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-layout-and-page-breaks.mp4)
+https://github.com/user-attachments/assets/52602517-dff1-4657-8937-adb65fefb8a7
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-layout-and-page-breaks.mp4)** (MP4, 4.48 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/form-layout-and-page-breaks.mp4](videos/form-layout-and-page-breaks.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

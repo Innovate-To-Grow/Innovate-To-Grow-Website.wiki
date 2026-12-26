@@ -2,15 +2,13 @@
 
 > Set up a check-in point for an event, and check people in with their ticket code or by name.
 
-**Section:** Events & Schedule · **Where:** Events → Events & Registrations → Check-ins · **Length:** 2:07
+**Section:** Events & Schedule · **Where:** Events → Events & Registrations → Check-ins · **Length:** 2:09
 
 ## Watch
 
-[![Check-in on the day – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/event-check-in-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/event-check-in.mp4)
+https://github.com/user-attachments/assets/cf9bedde-1e38-47b3-a789-8739683daf29
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/event-check-in.mp4)** (MP4, 3.78 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/event-check-in.mp4](videos/event-check-in.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > Choose how the winners look on the event page, then reveal them to visitors, and hide them again.
 
-**Section:** Events & Schedule · **Where:** Events → Current Projects & Schedule → an event → Winners display · **Length:** 2:03
+**Section:** Events & Schedule · **Where:** Events → Current Projects & Schedule → an event → Winners display · **Length:** 2:05
 
 ## Watch
 
-[![Show and hide the winners – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/winners-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/winners.mp4)
+https://github.com/user-attachments/assets/a50ad234-7ec7-4255-856b-a594de6314d1
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/winners.mp4)** (MP4, 5.52 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/winners.mp4](videos/winners.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

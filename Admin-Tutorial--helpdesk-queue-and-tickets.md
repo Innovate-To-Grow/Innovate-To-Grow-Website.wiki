@@ -2,15 +2,13 @@
 
 > Read the Helpdesk queue and its tabs (Awaiting Reply, SLA Breached, Automated & Spam, Ingest Problems), open a ticket, set its category and status, and leave an internal note. Replies stay off while shadow mode is on.
 
-**Section:** Helpdesk · **Where:** Helpdesk → Queue · **Length:** 2:27
+**Section:** Helpdesk · **Where:** Helpdesk → Queue · **Length:** 2:29
 
 ## Watch
 
-[![Helpdesk: read the queue, open a ticket and add a note – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/helpdesk-queue-and-tickets-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/helpdesk-queue-and-tickets.mp4)
+https://github.com/user-attachments/assets/26e6bdb0-88cf-403f-8b09-25446454f7d1
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/helpdesk-queue-and-tickets.mp4)** (MP4, 4.66 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/helpdesk-queue-and-tickets.mp4](videos/helpdesk-queue-and-tickets.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

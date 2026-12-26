@@ -2,15 +2,13 @@
 
 > Set when a form closes, how many answers it takes, who may answer, what happens after submitting, and whether people can save progress or edit their answers.
 
-**Section:** Dynamic Forms · **Where:** Dynamic Forms → Forms → a form → Settings · **Length:** 2:24
+**Section:** Dynamic Forms · **Where:** Dynamic Forms → Forms → a form → Settings · **Length:** 2:26
 
 ## Watch
 
-[![Form settings: closing date, limits, saving progress and editing answers – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-settings-and-closing-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-settings-and-closing.mp4)
+https://github.com/user-attachments/assets/561959d2-c8e0-4b91-82c7-562aee7d326f
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-settings-and-closing.mp4)** (MP4, 4.46 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/form-settings-and-closing.mp4](videos/form-settings-and-closing.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

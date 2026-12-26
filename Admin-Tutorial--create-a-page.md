@@ -2,15 +2,13 @@
 
 > Add a new website page with its address, a title and two blocks, save it as a draft, then publish it.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → + (Add) · **Length:** 2:10
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → + (Add) · **Length:** 2:12
 
 ## Watch
 
-[![Create a page – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/create-a-page-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/create-a-page.mp4)
+https://github.com/user-attachments/assets/5ddefbd8-5811-4063-a458-4f8914cc486c
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/create-a-page.mp4)** (MP4, 3.39 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/create-a-page.mp4](videos/create-a-page.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > Add the schedule of a new event, fill in its details, sheet link and agenda lines, edit the lines, and switch the schedule to Active when it is ready.
 
-**Section:** Events & Schedule · **Where:** Events → Current Projects & Schedule → + (Add) · **Length:** 2:40
+**Section:** Events & Schedule · **Where:** Events → Current Projects & Schedule → + (Add) · **Length:** 2:42
 
 ## Watch
 
-[![Set up the schedule for an event – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/set-up-a-schedule-for-an-event-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/set-up-a-schedule-for-an-event.mp4)
+https://github.com/user-attachments/assets/d6044500-fb5f-4842-a6f4-4bc095f0cbe0
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/set-up-a-schedule-for-an-event.mp4)** (MP4, 5.61 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/set-up-a-schedule-for-an-event.mp4](videos/set-up-a-schedule-for-an-event.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

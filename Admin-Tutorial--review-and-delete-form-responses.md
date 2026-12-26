@@ -2,15 +2,13 @@
 
 > Narrow the responses list with filters, mark several responses as reviewed at once, open an uploaded file, and delete responses you no longer need.
 
-**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → Responses · **Length:** 2:45
+**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → Responses · **Length:** 2:47
 
 ## Watch
 
-[![Review, open and delete form responses – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/review-and-delete-form-responses-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/review-and-delete-form-responses.mp4)
+https://github.com/user-attachments/assets/def7e31d-f732-45ca-9686-ec5433e235b3
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/review-and-delete-form-responses.mp4)** (MP4, 5.16 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/review-and-delete-form-responses.mp4](videos/review-and-delete-form-responses.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

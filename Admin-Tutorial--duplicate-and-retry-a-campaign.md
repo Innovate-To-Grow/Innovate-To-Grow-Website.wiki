@@ -2,15 +2,13 @@
 
 > A sent campaign is locked. Duplicate it to send again to the people who missed it, and resume the recipients that the delivery limits held back.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → a sent campaign → Duplicate campaign · **Length:** 2:26
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → a sent campaign → Duplicate campaign · **Length:** 2:28
 
 ## Watch
 
-[![Send a campaign again: duplicate and resume – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/duplicate-and-retry-a-campaign-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/duplicate-and-retry-a-campaign.mp4)
+https://github.com/user-attachments/assets/55db0369-9a16-4c26-bb2f-a73ee0e6a636
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/duplicate-and-retry-a-campaign.mp4)** (MP4, 5.04 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/duplicate-and-retry-a-campaign.mp4](videos/duplicate-and-retry-a-campaign.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

@@ -2,15 +2,13 @@
 
 > Open the responses to a form, search them, read one in full, mark it reviewed, quarantine a file, then export all responses to a file.
 
-**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → Responses / Exports · **Length:** 2:07
+**Section:** Dynamic Forms · **Where:** Content Management System → Dynamic Forms → Responses / Exports · **Length:** 2:09
 
 ## Watch
 
-[![Read form responses and export them – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-responses-and-exports-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-responses-and-exports.mp4)
+https://github.com/user-attachments/assets/0a50647f-f6d2-45f8-b52c-15b4e9021a8c
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/form-responses-and-exports.mp4)** (MP4, 3.83 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/form-responses-and-exports.mp4](videos/form-responses-and-exports.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

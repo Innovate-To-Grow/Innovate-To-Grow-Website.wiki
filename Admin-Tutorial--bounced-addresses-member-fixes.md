@@ -2,15 +2,13 @@
 
 > From a bounced address's own page, make the member's other verified address the primary, replace the address, delete it, or deactivate the account instead of deleting it.
 
-**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Bounced addresses → (an address) · **Length:** 2:44
+**Section:** Email Monitoring · **Where:** Broadcast Delivery → Delivery Operations → Bounced addresses → (an address) · **Length:** 2:46
 
 ## Watch
 
-[![Bounced addresses: fix the member behind a bounced address – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/bounced-addresses-member-fixes-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/bounced-addresses-member-fixes.mp4)
+https://github.com/user-attachments/assets/1363a4e0-e578-426e-ab61-ebd1b924ece6
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/bounced-addresses-member-fixes.mp4)** (MP4, 12.94 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/bounced-addresses-member-fixes.mp4](videos/bounced-addresses-member-fixes.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

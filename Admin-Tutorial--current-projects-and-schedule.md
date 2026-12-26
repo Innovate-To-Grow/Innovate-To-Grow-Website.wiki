@@ -2,15 +2,13 @@
 
 > Pull the event-day schedule from its Google Sheet and see what changes: the teams, the tracks, the winners and the sync log. The sheet is a local stand-in in this demo.
 
-**Section:** Events & Schedule · **Where:** Events → Current Projects & Schedule · **Length:** 3:03
+**Section:** Events & Schedule · **Where:** Events → Current Projects & Schedule · **Length:** 3:05
 
 ## Watch
 
-[![Current projects and schedule – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/current-projects-and-schedule-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/current-projects-and-schedule.mp4)
+https://github.com/user-attachments/assets/69533d74-4cf1-4ee3-b948-78d9bd16a1c3
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/current-projects-and-schedule.mp4)** (MP4, 7.41 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/current-projects-and-schedule.mp4](videos/current-projects-and-schedule.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

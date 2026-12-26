@@ -2,15 +2,13 @@
 
 > Open an event that already exists, change its details, switch registration off, and see what closing does and does not change.
 
-**Section:** Events & Schedule · **Where:** Events → Events & Registrations → (event name) · **Length:** 1:51
+**Section:** Events & Schedule · **Where:** Events → Events & Registrations → (event name) · **Length:** 1:53
 
 ## Watch
 
-[![Edit an event and close registration – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/edit-an-event-and-close-registration-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/edit-an-event-and-close-registration.mp4)
+https://github.com/user-attachments/assets/5abf25bd-0d3c-4ac7-87a0-4f7c45bf359c
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/edit-an-event-and-close-registration.mp4)** (MP4, 3.19 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/edit-an-event-and-close-registration.mp4](videos/edit-an-event-and-close-registration.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

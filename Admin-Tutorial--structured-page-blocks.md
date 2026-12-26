@@ -2,15 +2,13 @@
 
 > Add the five structural blocks to a draft page, move one down, and use Show/Hide Raw JSON to copy and edit the page's blocks as text.
 
-**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → a page → Content Blocks → Add Block · **Length:** 2:31
+**Section:** CMS & Website Content · **Where:** Content Management System → Page Content → a page → Content Blocks → Add Block · **Length:** 2:33
 
 ## Watch
 
-[![Structure a page: numbered steps, sections, a table, proposal cards and tiles – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/structured-page-blocks-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/structured-page-blocks.mp4)
+https://github.com/user-attachments/assets/a4a08afd-5122-4b59-95e0-7327712f75f7
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/structured-page-blocks.mp4)** (MP4, 4.7 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/structured-page-blocks.mp4](videos/structured-page-blocks.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

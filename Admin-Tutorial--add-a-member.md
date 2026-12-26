@@ -2,15 +2,13 @@
 
 > Create a new member record, with their name, organization and a verified email address.
 
-**Section:** Members · **Where:** Members & Authentication → Members → + (Add) · **Length:** 1:50
+**Section:** Members · **Where:** Members & Authentication → Members → + (Add) · **Length:** 1:52
 
 ## Watch
 
-[![Add a member – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-a-member-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-a-member.mp4)
+https://github.com/user-attachments/assets/1b7f7da1-09c7-47e7-b5aa-784b392365fc
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-a-member.mp4)** (MP4, 3.02 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/add-a-member.mp4](videos/add-a-member.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

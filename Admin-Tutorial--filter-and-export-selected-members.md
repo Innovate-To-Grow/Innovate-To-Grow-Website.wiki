@@ -2,15 +2,13 @@
 
 > Narrow the Members list with the seven filters, tick the people you want, and export just them as Excel, as vCard contact cards, or with the columns you choose.
 
-**Section:** Members · **Where:** Members & Authentication → Members → Filters / Actions · **Length:** 2:58
+**Section:** Members · **Where:** Members & Authentication → Members → Filters / Actions · **Length:** 3:00
 
 ## Watch
 
-[![Filter the members and export only the ones you pick – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/filter-and-export-selected-members-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/filter-and-export-selected-members.mp4)
+https://github.com/user-attachments/assets/a286c255-c962-411f-9b93-038ea78a0301
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/filter-and-export-selected-members.mp4)** (MP4, 5.12 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/filter-and-export-selected-members.mp4](videos/filter-and-export-selected-members.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

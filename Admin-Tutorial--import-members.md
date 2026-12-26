@@ -2,15 +2,13 @@
 
 > Upload a spreadsheet to add many people at once, review what each row would do, and confirm the import.
 
-**Section:** Members · **Where:** Members & Authentication → Members → Import Excel · **Length:** 2:31
+**Section:** Members · **Where:** Members & Authentication → Members → Import Excel · **Length:** 2:33
 
 ## Watch
 
-[![Import members from a spreadsheet – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/import-members-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/import-members.mp4)
+https://github.com/user-attachments/assets/e20061d4-6463-45a1-b2ea-38c71aee3e31
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/import-members.mp4)** (MP4, 5.16 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/import-members.mp4](videos/import-members.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

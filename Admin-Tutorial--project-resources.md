@@ -2,15 +2,13 @@
 
 > Pull past projects from a Google Sheet into the site, read the site's own report, and see what a changed or broken sheet does. The sheet is a local stand-in in this demo.
 
-**Section:** Events & Schedule · **Where:** Projects → Project Resources (Shared Links, Sync Logs) · **Length:** 2:55
+**Section:** Events & Schedule · **Where:** Projects → Project Resources (Shared Links, Sync Logs) · **Length:** 2:57
 
 ## Watch
 
-[![Project Resources – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/project-resources-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/project-resources.mp4)
+https://github.com/user-attachments/assets/14fa1d91-e741-420a-abed-ced11c87ca06
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/project-resources.mp4)** (MP4, 5.53 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/project-resources.mp4](videos/project-resources.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

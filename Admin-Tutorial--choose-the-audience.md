@@ -2,15 +2,13 @@
 
 > Pick the audience of a broadcast email, decide which addresses are used, exclude a group, and check the real list with Preview Recipients.
 
-**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → + (Add) → Audience · **Length:** 2:46
+**Section:** Campaigns & Email · **Where:** Broadcast Delivery → Broadcast Campaigns → + (Add) → Audience · **Length:** 2:48
 
 ## Watch
 
-[![Choose who receives an email – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-the-audience-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-the-audience.mp4)
+https://github.com/user-attachments/assets/cfc687b7-c933-4931-86b6-f2802cd0937c
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/choose-the-audience.mp4)** (MP4, 5.98 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/choose-the-audience.mp4](videos/choose-the-audience.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

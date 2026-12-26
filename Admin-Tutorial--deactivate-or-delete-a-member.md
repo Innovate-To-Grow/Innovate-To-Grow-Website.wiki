@@ -2,15 +2,13 @@
 
 > Stop a member from signing in without deleting anything, delete a member for good, and see the lockout protection on your own account.
 
-**Section:** Members · **Where:** Members & Authentication → Members (list actions) / member page → Delete user · **Length:** 1:51
+**Section:** Members · **Where:** Members & Authentication → Members (list actions) / member page → Delete user · **Length:** 1:53
 
 ## Watch
 
-[![Deactivate or delete a member – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/deactivate-or-delete-a-member-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/deactivate-or-delete-a-member.mp4)
+https://github.com/user-attachments/assets/d84c8f21-928c-47e1-a8de-5dca26cededb
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/deactivate-or-delete-a-member.mp4)** (MP4, 3.55 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/deactivate-or-delete-a-member.mp4](videos/deactivate-or-delete-a-member.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 

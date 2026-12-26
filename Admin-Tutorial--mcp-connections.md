@@ -2,15 +2,13 @@
 
 > See which AI assistants may work in the admin, read their call log, and answer an approval request.
 
-**Section:** Site Settings & System Intelligence · **Where:** Site Settings → MCP Connections · **Length:** 2:05
+**Section:** Site Settings & System Intelligence · **Where:** Site Settings → MCP Connections · **Length:** 2:07
 
 ## Watch
 
-[![Manage AI assistant connections – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/mcp-connections-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/mcp-connections.mp4)
+https://github.com/user-attachments/assets/86fe76e1-9088-4e15-b473-05dbf62991fe
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/mcp-connections.mp4)** (MP4, 3.61 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/mcp-connections.mp4](videos/mcp-connections.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
