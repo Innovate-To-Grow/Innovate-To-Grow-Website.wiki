@@ -6,11 +6,9 @@
 
 ## Watch
 
-[![Add a link in an email – video thumbnail](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-a-link-in-an-email-thumbnail.png)](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-a-link-in-an-email.mp4)
+https://github.com/user-attachments/assets/ff7fab39-ffd5-4e68-8e9e-614c674af134
 
-▶ **[Watch the video](https://github.com/Innovate-To-Grow/Innovate-To-Grow-Website/releases/download/admin-tutorials/add-a-link-in-an-email.mp4)** (MP4, 5.85 MB, English narration and captions). GitHub cannot play videos inside wiki pages, so the link downloads the MP4 file: open it with any video player.
-
-**In-repo copy (direct download):** [videos/add-a-link-in-an-email.mp4](videos/add-a-link-in-an-email.mp4) – the same MP4 file, stored in this wiki's own repository.
+English narration and captions.
 
 _The videos use a demo copy of the site with made-up people and example.com addresses only. Nothing in them is real data._
 
